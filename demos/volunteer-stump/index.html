@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volunteer Stump &amp; Land Clearing — Stump Grinding in Knoxville, TN</title>
+<meta name="description" content="Volunteer Stump & Land Clearing — fast, affordable stump grinding and land clearing in Knoxville, Sevierville, Pigeon Forge and surrounding areas. Residential and commercial. Call 865-297-7386.">
+<style>
+  :root{
+    --forest:#2f3e2e; --forest-2:#3b4f39; --orange:#d8813a; --orange-dark:#bd6a27;
+    --cream:#f7f4ee; --ink:#1e271d; --muted:#5d6a5b;
+    --radius:14px; --maxw:1120px;
+    --font:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--font);color:var(--ink);background:var(--cream);line-height:1.55}
+  a{color:inherit}
+  svg{display:block;max-width:100%}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+  header.site{position:sticky;top:0;z-index:20;background:var(--forest);color:#fff;border-bottom:3px solid var(--orange)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 22px;max-width:var(--maxw);margin:0 auto}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand .mark{width:40px;height:40px;flex:0 0 40px}
+  .brand b{font-size:1.03rem;letter-spacing:.3px;display:block}
+  .brand span{font-size:.76rem;color:#d9cfbd;letter-spacing:.8px;text-transform:uppercase}
+  .callbtn{display:inline-block;background:var(--orange);color:#fff;font-weight:700;padding:10px 16px;border-radius:999px;text-decoration:none;white-space:nowrap}
+  .callbtn:hover{background:var(--orange-dark)}
+  .hero{background:linear-gradient(155deg,var(--forest) 0%,var(--forest-2) 60%,#4a6046 100%);color:#fff;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center;padding:64px 22px 76px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;letter-spacing:1.4px;text-transform:uppercase;color:#f2c08a;font-weight:700;margin:0 0 12px}
+  h1{font-size:clamp(2rem,4.4vw,3.05rem);line-height:1.08;margin:0 0 16px;letter-spacing:-.5px}
+  .hero p.lead{font-size:1.08rem;color:#e9e2d4;max-width:33em;margin:0 0 26px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none}
+  .btn-primary{background:var(--orange);color:#fff}
+  .btn-primary:hover{background:var(--orange-dark)}
+  .btn-ghost{border:2px solid rgba(255,255,255,.45);color:#fff}
+  .btn-ghost:hover{border-color:var(--orange);color:#f2c08a}
+  .hero-note{margin-top:22px;font-size:.9rem;color:#d9cfbd}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-radius:var(--radius);box-shadow:0 18px 40px rgba(0,0,0,.15);margin-top:-38px;position:relative;z-index:5}
+  .stats div{padding:20px 18px;text-align:center;border-right:1px solid #e9e2d6}
+  .stats div:last-child{border-right:0}
+  .stats b{display:block;font-size:1.3rem;color:var(--forest)}
+  .stats span{font-size:.8rem;color:var(--muted);letter-spacing:.3px}
+  section{padding:64px 0}
+  .kicker{font-size:.78rem;letter-spacing:1.4px;text-transform:uppercase;color:var(--orange-dark);font-weight:700;margin:0 0 8px}
+  h2{font-size:clamp(1.5rem,2.8vw,2.1rem);margin:0 0 12px;color:var(--forest);letter-spacing:-.3px}
+  .sub{color:var(--muted);max-width:46em;margin:0 0 32px}
+  .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .card{background:#fff;border:1px solid #e6dfd2;border-radius:var(--radius);padding:26px;box-shadow:0 6px 18px rgba(47,62,46,.05)}
+  .card .icon{width:48px;height:48px;border-radius:12px;background:#f3e4d3;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+  .card h3{margin:0 0 8px;font-size:1.2rem;color:var(--forest)}
+  .card p{margin:0 0 10px;color:var(--muted);font-size:.96rem}
+  .card ul{margin:0;padding-left:18px;color:var(--muted);font-size:.94rem}
+  .card li{margin-bottom:4px}
+  .why{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .why .card{padding:22px}
+  .why h3{font-size:1.02rem}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .step{background:var(--forest);color:#e9e2d4;border-radius:var(--radius);padding:24px}
+  .step b{display:inline-flex;width:32px;height:32px;border-radius:50%;background:var(--orange);color:#fff;align-items:center;justify-content:center;font-size:.95rem;margin-bottom:12px}
+  .step h3{margin:0 0 6px;color:#fff;font-size:1.05rem}
+  .step p{margin:0;font-size:.92rem;color:#d9cfbd}
+  .areas{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .chip{background:#fff;border:1px solid #d8cfc0;border-radius:999px;padding:8px 14px;font-size:.88rem;color:var(--forest)}
+  .contact{background:var(--forest);color:#fff}
+  .contact h2{color:#fff}
+  .contact .sub{color:#e9e2d4}
+  .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:start}
+  .contact-box{background:#232f22;border:1px solid #4a6046;border-radius:var(--radius);padding:26px}
+  .contact-box a.big{font-size:1.7rem;font-weight:800;color:#f2c08a;text-decoration:none;display:block;margin-bottom:6px}
+  .contact-box p{margin:6px 0;color:#e9e2d4}
+  .contact-box .mail{color:#fff;font-weight:600}
+  .quote-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+  .quote-list li{background:rgba(255,255,255,.06);border:1px solid #4a6046;border-radius:11px;padding:12px 14px;font-size:.94rem;color:#e9e2d4}
+  footer{background:#1c261b;color:#a9b3a3;padding:26px 22px;font-size:.85rem}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+  @media(max-width:860px){
+    .hero .wrap{grid-template-columns:1fr}
+    .hero-art{display:none}
+    .grid2,.why,.steps,.stats,.contact-grid{grid-template-columns:1fr}
+    .stats div{border-right:0;border-bottom:1px solid #e9e2d6}
+    .stats div:last-child{border-bottom:0}
+    .bar{flex-wrap:wrap;justify-content:center;text-align:center}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="bar">
+    <a class="brand" href="#top" aria-label="Volunteer Stump and Land Clearing home">
+      <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#3b4f39" stroke="#d8813a" stroke-width="2"/><ellipse cx="24" cy="17" rx="10" ry="5" fill="#d8813a"/><rect x="14" y="17" width="20" height="14" rx="3" fill="#f7f4ee"/><path d="M18 24h12M18 28h8" stroke="#2f3e2e" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <span><b>Volunteer Stump &amp; Land Clearing</b><span>Knoxville, TN</span></span>
+    </a>
+    <a class="callbtn" href="tel:+18652977386">Call 865-297-7386</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:0">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Stump grinding &amp; land clearing</p>
+        <h1>Stumps gone. Land ready.</h1>
+        <p class="lead">Fast, affordable stump grinding and land clearing for homes and businesses in Knoxville, Sevierville, Pigeon Forge and the surrounding area.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="tel:+18652977386">Call for a free quote</a>
+          <a class="btn btn-ghost" href="#services">See what we do</a>
+        </div>
+        <p class="hero-note">Residential &amp; commercial · Knoxville · Sevierville · Pigeon Forge</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 420 320" role="img" aria-label="Stylized illustration of a stump and open land">
+          <circle cx="330" cy="64" r="34" fill="#4a6046"/>
+          <path d="M14 246c42-24 82-16 122-38 38-21 70-56 114-56 44 0 76 34 108 56 22 15 40 22 54 30v40H14z" fill="#3b4f39"/>
+          <path d="M0 282c70-16 140-18 210-14 70 4 140 14 210 24v28H0z" fill="#2f3e2e"/>
+          <ellipse cx="140" cy="252" rx="54" ry="16" fill="#d8813a"/>
+          <path d="M96 220h88l-8 30h-72z" fill="#f7f4ee"/>
+          <path d="M96 220c0-10 20-18 44-18s44 8 44 18" fill="#e9e2d4" stroke="#d8813a" stroke-width="3"/>
+          <ellipse cx="140" cy="220" rx="44" ry="13" fill="#bd6a27"/>
+          <ellipse cx="140" cy="220" rx="26" ry="7" fill="#d8813a" opacity=".85"/>
+          <path d="M250 246l30-54 26 54z" fill="#4a6046"/>
+          <rect x="270" y="246" width="14" height="26" fill="#1f2a1e"/>
+          <path d="M300 250l22-36 20 36z" fill="#3b4f39"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" role="list">
+      <div role="listitem"><b>Fast &amp; Affordable</b><span>Honest quotes, quick work</span></div>
+      <div role="listitem"><b>Residential &amp; Commercial</b><span>Homes, lots and businesses</span></div>
+      <div role="listitem"><b>Free Quotes</b><span>Call 865-297-7386</span></div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <p class="kicker">Services</p>
+      <h2>Stump grinding &amp; land clearing in Knoxville, TN</h2>
+      <p class="sub">Whether it's one stubborn stump in the yard or an overgrown lot you want back, we've got the equipment to clear it and leave things tidy.</p>
+      <div class="grid2">
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" width="26" height="26"><ellipse cx="12" cy="7" rx="7" ry="3.4" fill="#2f3e2e"/><path d="M5 7v9c0 1.9 3.1 3.4 7 3.4s7-1.5 7-3.4V7" stroke="#bd6a27" stroke-width="2.2" fill="none"/><path d="M9 12.5h6" stroke="#bd6a27" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <h3>Stump Grinding</h3>
+          <p>We grind stumps below ground level so you can mow, plant grass, build or park where the stump used to be.</p>
+          <ul>
+            <li>Single stumps or whole yards</li>
+            <li>Works in tight spots near fences and driveways</li>
+            <li>Debris cleaned up before we leave</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M2 20h20v2H2z" fill="#2f3e2e"/><path d="M4 20l4-7 3 4 4-9 4 7 2-3v8z" fill="#bd6a27"/></svg></div>
+          <h3>Land Clearing</h3>
+          <p>Clearing overgrown lots, brush and small trees so your land is usable again — for building, pasture, or simply a cleaner view.</p>
+          <ul>
+            <li>Residential and commercial properties</li>
+            <li>Brush and small-tree removal</li>
+            <li>Ready-to-use ground</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" width="26" height="26"><path d="M4 20V9l4-4 4 4v11h-2v-6H6v6z" fill="#2f3e2e"/><path d="M14 20V4h4l2 3v13h-2v-6h-2v6z" fill="#bd6a27"/></svg></div>
+          <h3>For Homes</h3>
+          <p>Yard stumps, fence-line cleanup and small lot clearing — leave the heavy work to us and enjoy your yard again.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" width="26" height="26"><rect x="3" y="8" width="8" height="12" rx="1.5" fill="#2f3e2e"/><rect x="13" y="5" width="8" height="15" rx="1.5" fill="#bd6a27"/><rect x="5.5" y="11" width="3" height="3" fill="#f7f4ee"/><rect x="15.5" y="8" width="3" height="3" fill="#f7f4ee"/></svg></div>
+          <h3>For Businesses</h3>
+          <p>Commercial lots, rental properties and job sites — dependable clearing and grinding that keeps your project moving.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff;border-top:1px solid #e6dfd2;border-bottom:1px solid #e6dfd2">
+    <div class="wrap">
+      <p class="kicker">Why choose us</p>
+      <h2>Why folks around Knoxville call us</h2>
+      <div class="why">
+        <div class="card"><h3>Fast &amp; affordable</h3><p style="color:var(--muted)">Straightforward pricing and quick scheduling, so your project doesn't sit around waiting.</p></div>
+        <div class="card"><h3>Local &amp; reliable</h3><p style="color:var(--muted)">Based right here in Knoxville and serving Sevierville, Pigeon Forge and the surrounding area.</p></div>
+        <div class="card"><h3>Homes &amp; businesses</h3><p style="color:var(--muted)">From backyard stumps to commercial lots, we handle residential and commercial work alike.</p></div>
+      </div>
+      <div class="areas" aria-label="Service areas">
+        <span class="chip">Knoxville</span>
+        <span class="chip">Sevierville</span>
+        <span class="chip">Pigeon Forge</span>
+        <span class="chip">Surrounding areas</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="kicker">How it works</p>
+      <h2>Three easy steps</h2>
+      <div class="steps">
+        <div class="step"><b>1</b><h3>Call or email</h3><p>Tell us what you need cleared or ground. Call 865-297-7386 or write volstump@gmail.com.</p></div>
+        <div class="step"><b>2</b><h3>Get your quote</h3><p>We talk through the job and give you a clear, fair price.</p></div>
+        <div class="step"><b>3</b><h3>Stumps gone</h3><p>We grind, clear and tidy up — leaving your land ready to use.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <p class="kicker" style="color:#f2c08a">Free quote</p>
+      <h2>Got a stump or lot to clear?</h2>
+      <p class="sub">Call or send a message with the details and we'll get back to you with a quote.</p>
+      <div class="contact-grid">
+        <div class="contact-box">
+          <a class="big" href="tel:+18652977386">865-297-7386</a>
+          <p>Email: <a class="mail" href="mailto:volstump@gmail.com">volstump@gmail.com</a></p>
+          <p style="margin-top:14px">Serving Knoxville, Sevierville, Pigeon Forge and surrounding areas.</p>
+        </div>
+        <ul class="quote-list">
+          <li>Stump grinding done below ground level</li>
+          <li>Land clearing for residential &amp; commercial</li>
+          <li>Fast, affordable, dependable</li>
+          <li>Free quotes — just give us a call</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Volunteer Stump &amp; Land Clearing — Knoxville, TN</span>
+    <span>Stump Grinding · Land Clearing · Residential &amp; Commercial</span>
+  </div>
+</footer>
+
+</body>
+</html>

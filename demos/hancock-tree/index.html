@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hancock Tree Service — Tree Removal &amp; Trimming in Knoxville, TN</title>
+<meta name="description" content="Hancock Tree Service — Knoxville's tree removal experts. Tree removal, trimming, crane service, storm damage, stump grinding, lot clearing. Licensed and insured. Call 865-924-8733.">
+<style>
+  :root{
+    --green:#16352b; --green-2:#1f4638; --lime:#9ad25f; --lime-dark:#7ab33c;
+    --cream:#f6f7f1; --ink:#0f211b; --muted:#5b6f66;
+    --radius:14px; --maxw:1120px;
+    --font:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--font);color:var(--ink);background:var(--cream);line-height:1.55}
+  a{color:inherit}
+  img,svg{max-width:100%;display:block}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+  header.site{position:sticky;top:0;z-index:20;background:var(--green);color:#fff;border-bottom:3px solid var(--lime)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 22px;max-width:var(--maxw);margin:0 auto}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .brand .mark{width:40px;height:40px;flex:0 0 40px}
+  .brand b{font-size:1.05rem;letter-spacing:.4px;display:block}
+  .brand span{font-size:.78rem;color:#cfe3c8;letter-spacing:.8px;text-transform:uppercase}
+  .callbtn{display:inline-block;background:var(--lime);color:var(--ink);font-weight:700;padding:10px 16px;border-radius:999px;text-decoration:none;white-space:nowrap}
+  .callbtn:hover{background:var(--lime-dark);color:#fff}
+  .hero{background:linear-gradient(160deg,var(--green) 0%,var(--green-2) 55%,#245342 100%);color:#fff;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;padding:64px 22px 72px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;letter-spacing:1.4px;text-transform:uppercase;color:var(--lime);font-weight:700;margin:0 0 12px}
+  h1{font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.08;margin:0 0 16px;letter-spacing:-.5px}
+  .hero p.lead{font-size:1.08rem;color:#dcebd6;max-width:33em;margin:0 0 26px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none}
+  .btn-primary{background:var(--lime);color:var(--ink)}
+  .btn-primary:hover{background:var(--lime-dark);color:#fff}
+  .btn-ghost{border:2px solid rgba(255,255,255,.45);color:#fff}
+  .btn-ghost:hover{border-color:var(--lime);color:var(--lime)}
+  .award{margin-top:26px;display:flex;align-items:center;gap:10px;font-size:.9rem;color:#cfe3c8}
+  .award svg{width:22px;height:22px;flex:0 0 22px}
+  .hero-art{position:relative;min-height:280px}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-radius:var(--radius);box-shadow:0 18px 40px rgba(0,0,0,.16);margin-top:-36px;position:relative;z-index:5}
+  .stats div{padding:20px 18px;text-align:center;border-right:1px solid #e4e9df}
+  .stats div:last-child{border-right:0}
+  .stats b{display:block;font-size:1.35rem;color:var(--green)}
+  .stats span{font-size:.8rem;color:var(--muted);letter-spacing:.4px}
+  section{padding:64px 0}
+  .kicker{font-size:.78rem;letter-spacing:1.4px;text-transform:uppercase;color:var(--lime-dark);font-weight:700;margin:0 0 8px}
+  h2{font-size:clamp(1.5rem,2.8vw,2.1rem);margin:0 0 12px;color:var(--green);letter-spacing:-.3px}
+  .sub{color:var(--muted);max-width:46em;margin:0 0 32px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{background:#fff;border:1px solid #e2e8dc;border-radius:var(--radius);padding:22px;box-shadow:0 6px 18px rgba(22,53,43,.05)}
+  .card .icon{width:44px;height:44px;border-radius:11px;background:#eaf3df;display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+  .card h3{margin:0 0 6px;font-size:1.05rem;color:var(--green)}
+  .card p{margin:0;color:var(--muted);font-size:.94rem}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:step}
+  .step{background:var(--green);color:#e8f2e2;border-radius:var(--radius);padding:24px}
+  .step b{display:inline-flex;width:32px;height:32px;border-radius:50%;background:var(--lime);color:var(--ink);align-items:center;justify-content:center;font-size:.95rem;margin-bottom:12px}
+  .step h3{margin:0 0 6px;color:#fff;font-size:1.05rem}
+  .step p{margin:0;font-size:.92rem;color:#cfe3c8}
+  .areas{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .chip{background:#fff;border:1px solid #cfdcc4;border-radius:999px;padding:8px 14px;font-size:.88rem;color:var(--green)}
+  .contact{background:var(--green);color:#fff}
+  .contact h2{color:#fff}
+  .contact .sub{color:#cfe3c8}
+  .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:start}
+  .contact-box{background:#0f261f;border:1px solid #2c5344;border-radius:var(--radius);padding:26px}
+  .contact-box a.big{font-size:1.7rem;font-weight:800;color:var(--lime);text-decoration:none;display:block;margin-bottom:6px}
+  .contact-box p{margin:6px 0;color:#cfe3c8}
+  .contact-box .mail{color:#fff;font-weight:600}
+  .quote-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+  .quote-list li{background:rgba(255,255,255,.06);border:1px solid #2c5344;border-radius:11px;padding:12px 14px;font-size:.94rem;color:#e8f2e2}
+  footer{background:#0c1f18;color:#9fb6a4;padding:26px 22px;font-size:.85rem}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+  @media(max-width:860px){
+    .hero .wrap{grid-template-columns:1fr}
+    .hero-art{display:none}
+    .grid,.steps,.stats,.contact-grid{grid-template-columns:1fr}
+    .stats div{border-right:0;border-bottom:1px solid #e4e9df}
+    .stats div:last-child{border-bottom:0}
+    .bar{flex-wrap:wrap;justify-content:center;text-align:center}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="bar">
+    <a class="brand" href="#top" aria-label="Hancock Tree Service home">
+      <svg class="mark" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#245342" stroke="#9ad25f" stroke-width="2"/><path d="M24 9l7 9h-4l5 7h-3l5 7H10l5-7h-3l5-7h-4z" fill="#9ad25f"/><rect x="21.5" y="32" width="5" height="8" rx="1.5" fill="#f6f7f1"/></svg>
+      <span><b>Hancock Tree Service</b><span>Knoxville, TN</span></span>
+    </a>
+    <a class="callbtn" href="tel:+18659248733">Call 865-924-8733</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding:0">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Knoxville's tree removal experts</p>
+        <h1>Big trees down? Consider it handled.</h1>
+        <p class="lead">Tree removal, trimming, crane service, storm cleanup, stump grinding and lot clearing across Knoxville and the surrounding area. Licensed and insured, with free quotes.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="tel:+18659248733">Call for a free quote</a>
+          <a class="btn btn-ghost" href="#services">See services</a>
+        </div>
+        <p class="award">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 16.8 6.2 19.9l1.1-6.5L2.6 8.8l6.5-.9z" fill="#9ad25f"/></svg>
+          Knoxville area's only 8-time Angie's List Super Service Award winner
+        </p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 420 320" role="img" aria-label="Stylized illustration of trees and a crane">
+          <circle cx="330" cy="70" r="38" fill="#245342"/>
+          <path d="M20 270c40-30 80-20 120-46 36-24 74-60 118-63 42-3 72 30 100 51 24 18 44 26 62 34v44H20z" fill="#1b3e33"/>
+          <rect x="78" y="150" width="12" height="120" fill="#0f261f"/>
+          <circle cx="84" cy="130" r="42" fill="#2f6a50"/>
+          <circle cx="52" cy="150" r="28" fill="#3b7d5e"/>
+          <circle cx="116" cy="148" r="30" fill="#275a45"/>
+          <rect x="130" y="120" width="150" height="8" fill="#9ad25f" transform="rotate(-12 130 120)"/>
+          <rect x="126" y="126" width="8" height="140" fill="#0f261f"/>
+          <line x1="160" y1="105" x2="160" y2="170" stroke="#cfe3c8" stroke-width="2"/>
+          <rect x="148" y="168" width="24" height="20" fill="#9ad25f"/>
+          <rect x="150" y="140" width="40" height="26" rx="4" fill="#1b3e33" stroke="#9ad25f" stroke-width="2"/>
+          <rect x="156" y="146" width="12" height="10" fill="#9ad25f"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" role="list">
+      <div role="listitem"><b>Licensed &amp; Insured</b><span>Full coverage on every job</span></div>
+      <div role="listitem"><b>8-time Award</b><span>Angie's List Super Service</span></div>
+      <div role="listitem"><b>Free Quotes</b><span>Call 865-924-8733</span></div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <p class="kicker">What we do</p>
+      <h2>Tree services, done safely and cleanly</h2>
+      <p class="sub">From a single overgrown limb to a full lot clearing, Hancock Tree Service brings the crew, the equipment and the experience to do it right.</p>
+      <div class="grid">
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 2l5 7h-3l4 6H6l4-6H7z" fill="#16352b"/><rect x="10.7" y="15" width="2.6" height="6" fill="#7ab33c"/></svg></div>
+          <h3>Tree Removal</h3><p>Safe, controlled removal of trees of any size, including tight spots near homes and power lines.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24"><circle cx="7" cy="12" r="4" fill="#16352b"/><circle cx="16" cy="9" r="4" fill="#7ab33c"/><rect x="3" y="19" width="18" height="2.5" rx="1" fill="#16352b"/></svg></div>
+          <h3>Tree Trimming</h3><p>Shaping, thinning and dead-wood removal that keeps your trees healthy and your property safe.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24"><rect x="4" y="4" width="4" height="14" fill="#16352b"/><rect x="4" y="4" width="15" height="3" fill="#7ab33c"/><line x1="15" y1="7" x2="15" y2="13" stroke="#16352b" stroke-width="2"/><rect x="12.5" y="13" width="5" height="3" fill="#16352b"/></svg></div>
+          <h3>Crane Service</h3><p>Precision crane work for tall, heavy or hard-to-reach trees where standard rigging won't do.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 3l7 9h-4l3 5H6l3-5H5z" fill="#16352b"/><path d="M13 2L8 13h3l-2 7" stroke="#7ab33c" stroke-width="2" fill="none"/></svg></div>
+          <h3>Storm Damage</h3><p>Fast response when storms bring down limbs and trees. We clear hazards and haul the debris away.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24"><rect x="3" y="9" width="18" height="4" rx="2" fill="#16352b"/><rect x="5" y="15" width="14" height="4" rx="2" fill="#7ab33c"/></svg></div>
+          <h3>Brush Chipping</h3><p>We feed limbs and brush straight into the chipper and leave the site clean when we leave.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24"><ellipse cx="12" cy="7" rx="6" ry="3" fill="#7ab33c"/><path d="M6 7v8c0 1.7 2.7 3 6 3s6-1.3 6-3V7" stroke="#16352b" stroke-width="2" fill="none"/></svg></div>
+          <h3>Stump Grinding</h3><p>Grind down those leftover stumps so you can mow, plant or build where they stood.</p>
+        </div>
+        <div class="card" style="grid-column:span 2">
+          <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M2 20h20v2H2z" fill="#16352b"/><path d="M5 20l3-6 3 4 3-8 3 5 2-3v8z" fill="#7ab33c"/></svg></div>
+          <h3>Lot Clearing</h3><p>Clearing lots and overgrown acreage for building, fencing or just reclaiming your view — with debris hauled off.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 2l2.6 5.4L20 8.3l-4 3.9.9 5.6L12 15l-4.9 2.8.9-5.6-4-3.9 5.4-.9z" fill="#7ab33c"/></svg></div>
+          <h3>Award-winning crew</h3><p>Recognized eight times by Angie's List for outstanding service. Licensed and insured.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff;border-top:1px solid #e2e8dc;border-bottom:1px solid #e2e8dc">
+    <div class="wrap">
+      <p class="kicker">How it works</p>
+      <h2>Simple, from first call to clean yard</h2>
+      <div class="steps">
+        <div class="step"><b>1</b><h3>Call or send a message</h3><p>Tell us what's going on. Call 865-924-8733 or email hancocktree@yahoo.com.</p></div>
+        <div class="step"><b>2</b><h3>Get a free quote</h3><p>We look at the job and give you an honest, no-pressure price.</p></div>
+        <div class="step"><b>3</b><h3>We handle it</h3><p>Our licensed, insured crew does the work and cleans up before we leave.</p></div>
+      </div>
+      <div class="areas" aria-label="Service areas">
+        <span class="chip">Knoxville</span>
+        <span class="chip">Powell</span>
+        <span class="chip">Maryville</span>
+        <span class="chip">Sevierville</span>
+        <span class="chip">Oak Ridge</span>
+        <span class="chip">Surrounding East Tennessee</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <p class="kicker" style="color:var(--lime)">Free estimate</p>
+      <h2>Ready to get those trees handled?</h2>
+      <p class="sub">Call the number below or send a quick note with a photo of the job. We'll get right back to you.</p>
+      <div class="contact-grid">
+        <div class="contact-box">
+          <a class="big" href="tel:+18659248733">865-924-8733</a>
+          <p>Second line: <a style="color:#fff;font-weight:600" href="tel:+18652768805">865-276-8805</a></p>
+          <p>Email: <a class="mail" href="mailto:hancocktree@yahoo.com">hancocktree@yahoo.com</a></p>
+          <p style="margin-top:14px">Serving Knoxville and surrounding areas of East Tennessee.</p>
+        </div>
+        <ul class="quote-list">
+          <li>Licensed and insured on every job</li>
+          <li>8-time Angie's List Super Service Award winner</li>
+          <li>Free quotes — no pressure, no surprises</li>
+          <li>Storm damage? Call us first — we'll handle the cleanup</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Hancock Tree Service — Knoxville, TN</span>
+    <span>Tree Removal · Trimming · Crane Service · Storm Damage · Stump Grinding · Lot Clearing</span>
+  </div>
+</footer>
+
+</body>
+</html>
