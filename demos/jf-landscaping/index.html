@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JF Landscaping | Landscaping Services in Knoxville, TN</title>
+<meta name="description" content="JF Landscaping — lawn care, landscape design, mulch, hardscaping and cleanups in Knoxville, TN. Call (865) 455-3964 for a free estimate.">
+<style>
+  :root{
+    --green:#1d3a26; --green2:#2f5c3c; --sage:#9db391; --gold:#c19a45; --cream:#faf7ef; --sand:#efe9d8; --ink:#20241e; --muted:#6a7063;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  header{position:sticky;top:0;z-index:20;background:rgba(250,247,239,.96);border-bottom:1px solid #ddd5bf;backdrop-filter:blur(6px)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;min-height:70px;gap:16px}
+  .logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+  .logo .mark{width:40px;height:40px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center}
+  .logo .name{font-family:Georgia,'Times New Roman',serif;font-size:1.35rem;font-weight:700;color:var(--green);letter-spacing:.01em;line-height:1}
+  .logo .name small{display:block;font-family:-apple-system,Segoe UI,Roboto,sans-serif;font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-top:4px}
+  nav a{color:var(--ink);text-decoration:none;font-size:.94rem;margin-left:22px}
+  nav a:hover{color:var(--green2)}
+  .tel{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#fff;font-weight:700;text-decoration:none;padding:11px 16px;border-radius:999px;font-size:.92rem;white-space:nowrap}
+  .tel:hover{background:var(--green2)}
+  .hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#f5f1e3,#faf7ef)}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding:72px 24px 78px}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.76rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--green2);margin-bottom:16px}
+  .eyebrow::before{content:"";width:28px;height:2px;background:var(--gold)}
+  h1{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:clamp(2.2rem,4.5vw,3.5rem);line-height:1.08;letter-spacing:-.01em;color:var(--green);margin-bottom:18px}
+  h1 em{font-style:italic;color:var(--gold)}
+  .lead{font-size:1.1rem;color:#4b5245;max-width:32em;margin-bottom:28px}
+  .actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .btn{display:inline-block;background:var(--green);color:#fff;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:8px}
+  .btn:hover{background:var(--green2)}
+  .btn.outline{background:transparent;color:var(--green);border:2px solid var(--green);padding:12px 20px}
+  .trust{display:flex;gap:26px;flex-wrap:wrap;margin-top:26px;font-size:.88rem;color:var(--muted)}
+  .trust span::before{content:"✦";color:var(--gold);margin-right:6px}
+  .scene{position:relative;height:320px;border-radius:16px;overflow:hidden;box-shadow:0 20px 44px rgba(29,58,38,.18)}
+  .scene svg{position:absolute;inset:0;width:100%;height:100%}
+  section{padding:72px 0}
+  .kicker{display:inline-flex;align-items:center;gap:10px;font-size:.76rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--green2);margin-bottom:12px}
+  .kicker::before{content:"";width:24px;height:2px;background:var(--gold)}
+  h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(1.7rem,3vw,2.3rem);line-height:1.15;color:var(--green);margin-bottom:12px}
+  .sec-intro{color:var(--muted);max-width:600px}
+  .sec-head{margin-bottom:38px}
+  .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .svc{background:#fff;border:1px solid #e4dcc8;border-radius:14px;padding:26px 22px;position:relative;overflow:hidden}
+  .svc::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--gold)}
+  .svc h3{font-family:Georgia,serif;font-size:1.18rem;color:var(--green);margin:14px 0 8px}
+  .svc p{font-size:.93rem;color:var(--muted)}
+  .svc .ic{width:42px;height:42px;border-radius:50%;background:#eef2e6;display:flex;align-items:center;justify-content:center}
+  .band{background:var(--green);color:#fff}
+  .band .kicker{color:var(--gold)}.band .kicker::before{background:var(--sage)}
+  .band h2{color:#fff}
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:8px}
+  .step .n{font-family:Georgia,serif;font-size:2.1rem;color:var(--gold);line-height:1;margin-bottom:10px}
+  .step h3{font-size:1.08rem;margin-bottom:6px}
+  .step p{color:#c6d2bd;font-size:.93rem}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+  .quote{background:#fff;border:1px solid #e4dcc8;border-radius:16px;padding:30px;box-shadow:0 16px 36px rgba(29,58,38,.08)}
+  .quote p{font-family:Georgia,serif;font-size:1.22rem;line-height:1.5;color:var(--green);margin-bottom:16px}
+  .quote cite{font-style:normal;font-size:.88rem;color:var(--muted);letter-spacing:.04em;text-transform:uppercase;font-weight:700}
+  .checklist{list-style:none;margin-top:16px;display:grid;gap:10px}
+  .checklist li{padding-left:30px;position:relative;font-size:.97rem}
+  .checklist li::before{content:"✓";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--green);color:var(--gold);font-size:.72rem;display:flex;align-items:center;justify-content:center;font-weight:800}
+  .contact{background:var(--sand);border-top:1px solid #ddd5bf}
+  .contact .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:start}
+  .contact .big{font-family:Georgia,serif;font-size:clamp(1.7rem,3vw,2.3rem);color:var(--green);line-height:1.2;margin:6px 0 12px}
+  .contact a.phone{font-size:1.5rem;font-weight:800;color:var(--green);text-decoration:none}
+  .card{background:#fff;border:1px solid #e4dcc8;border-radius:16px;padding:26px}
+  .card dl{display:grid;grid-template-columns:auto 1fr;gap:10px 14px;font-size:.95rem}
+  .card dt{color:var(--muted);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding-top:3px}
+  .card dd a{color:var(--green);font-weight:600}
+  footer{background:#122418;color:#96a88d;font-size:.84rem;padding:24px 0}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  @media(max-width:880px){.hero .wrap,.contact .wrap,.split{grid-template-columns:1fr}.services{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr}nav{display:none}.scene{height:230px}}
+  @media(max-width:560px){.services{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">
+      <span class="mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c19a45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-8"/><path d="M12 13c0-5 4-8 8-8 0 5-3 8-8 8z"/><path d="M12 15c0-4-3-6-7-6 0 4 3 6 7 6z"/></svg></span>
+      <span class="name">JF Landscaping<small>Knoxville, Tennessee</small></span>
+    </a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#about">Why JF</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="tel" href="tel:+18654553964">📞 (865) 455-3964</a>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Landscaping · Lawn Care · Hardscapes</span>
+      <h1>Your yard, <em>done beautifully.</em></h1>
+      <p class="lead">JF Landscaping designs, builds and maintains yards across Knoxville — from weekly lawn care to full landscape makeovers, mulch, stone work and seasonal cleanups.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+18654553964">Call for a free estimate</a>
+        <a class="btn outline" href="mailto:contact@jflandscapingtn.com">Email us</a>
+      </div>
+      <div class="trust">
+        <span>Locally owned</span><span>Free estimates</span><span>Residential &amp; commercial</span>
+      </div>
+    </div>
+    <div class="scene" aria-hidden="true">
+      <svg viewBox="0 0 460 320" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dce8d2"/><stop offset="1" stop-color="#f6f3e4"/></linearGradient>
+        </defs>
+        <rect width="460" height="320" fill="url(#sky2)"/>
+        <circle cx="380" cy="66" r="40" fill="#f2d58a" opacity=".8"/>
+        <path d="M0 190 Q120 150 230 178 T460 170 V320 H0 Z" fill="#b7cba3"/>
+        <path d="M0 220 Q140 185 260 212 T460 206 V320 H0 Z" fill="#8fae79"/>
+        <g>
+          <rect x="268" y="118" width="118" height="86" fill="#f3ead6" stroke="#c9b98f" stroke-width="2"/>
+          <path d="M256 120 L327 74 L398 120 Z" fill="#7c5a3a"/>
+          <rect x="306" y="150" width="26" height="54" fill="#4f6d4b"/>
+          <rect x="356" y="138" width="18" height="18" fill="#9cc0d6" stroke="#c9b98f"/>
+        </g>
+        <g fill="#4f7a4b">
+          <circle cx="90" cy="160" r="34"/><circle cx="128" cy="176" r="26"/><rect x="84" y="176" width="8" height="42" fill="#6b4a2e"/>
+        </g>
+        <g fill="#3f6b41">
+          <circle cx="190" cy="190" r="20"/><rect x="187" y="200" width="6" height="28" fill="#6b4a2e"/>
+        </g>
+        <path d="M0 250 Q90 236 200 252 T460 246 V320 H0 Z" fill="#6f9460"/>
+        <path d="M150 268 l24 -22 24 22 z" fill="#d9c9a3"/>
+        <path d="M60 282 h120" stroke="#e9dfc4" stroke-width="8" stroke-linecap="round" opacity=".7"/>
+        <g fill="#e3a94f"><circle cx="330" cy="262" r="6"/><circle cx="352" cy="270" r="5"/><circle cx="312" cy="272" r="5"/></g>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Services</span>
+      <h2>Everything your landscape needs</h2>
+      <p class="sec-intro">One reliable crew for the whole yard — whether it's a weekly cut or a complete outdoor transformation.</p>
+    </div>
+    <div class="services">
+      <div class="svc">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1d3a26" stroke-width="2" stroke-linecap="round"><path d="M4 20c2-6 6-10 12-12"/><path d="M14 6c2 0 4 1 5 3-2 1-4 1-5-1"/><path d="M2 20h20"/></svg></div>
+        <h3>Lawn Care &amp; Maintenance</h3>
+        <p>Mowing, edging, trimming and blowing on a weekly or biweekly schedule that keeps your property sharp all season.</p>
+      </div>
+      <div class="svc">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1d3a26" stroke-width="2" stroke-linecap="round"><path d="M3 21h18"/><path d="M5 21V11l7-6 7 6v10"/><path d="M9 21v-5h6v5"/></svg></div>
+        <h3>Landscape Design &amp; Installation</h3>
+        <p>Planting beds, shrubs, ornamental trees and lawn installation laid out to look great and grow well in East Tennessee.</p>
+      </div>
+      <div class="svc">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1d3a26" stroke-width="2" stroke-linecap="round"><path d="M4 9h16"/><path d="M6 9l2 6h8l2-6"/><path d="M9 15v5M15 15v5"/></svg></div>
+        <h3>Mulch, Sod &amp; Pine Straw</h3>
+        <p>Fresh mulch and pine straw beds, new sod where grass won't come back, and seeding to fill bare spots.</p>
+      </div>
+      <div class="svc">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1d3a26" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="8" height="6" rx="1"/><rect x="13" y="4" width="8" height="6" rx="1"/><rect x="8" y="14" width="8" height="6" rx="1"/></svg></div>
+        <h3>Hardscaping</h3>
+        <p>Retaining walls, patios, walkways and stone borders built to last and clean up the look of your yard.</p>
+      </div>
+      <div class="svc">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1d3a26" stroke-width="2" stroke-linecap="round"><path d="M12 3v18"/><path d="M12 9c-3 0-5-2-5-5 3 0 5 2 5 5z"/><path d="M12 14c3 0 5-2 5-5-3 0-5 2-5 5z"/></svg></div>
+        <h3>Trees, Shrubs &amp; Pruning</h3>
+        <p>Trimming, shaping and cleanup of overgrown shrubs and small trees so your beds and lines look tidy.</p>
+      </div>
+      <div class="svc">
+        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1d3a26" stroke-width="2" stroke-linecap="round"><path d="M4 7c3-2 5 2 8 0s5-2 8 0"/><path d="M4 13c3-2 5 2 8 0s5-2 8 0"/><path d="M4 19c3-2 5 2 8 0s5-2 8 0"/></svg></div>
+        <h3>Seasonal Cleanups</h3>
+        <p>Spring and fall cleanups — leaves, debris, cutbacks and bed refresh — so your property starts the season right.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="process" class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">How it works</span>
+      <h2>Three easy steps</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="n">01</div>
+        <h3>Call or text</h3>
+        <p>Tell us about your property and what you'd like done. Send a few photos if you have them.</p>
+      </div>
+      <div class="step">
+        <div class="n">02</div>
+        <h3>Free on-site estimate</h3>
+        <p>We come out, look at the yard, and give you a clear price with no surprises.</p>
+      </div>
+      <div class="step">
+        <div class="n">03</div>
+        <h3>We do the work</h3>
+        <p>Our crew arrives on schedule, does the job right and walks it with you before we leave.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="kicker">Why JF Landscaping</span>
+        <h2>A local crew that treats your yard like their own</h2>
+        <p class="sec-intro">JF Landscaping is a Knoxville-based landscaping company serving homeowners and businesses around 4925 Malta Rd and across the Knoxville area. We show up when we say we will, keep our pricing honest, and stand behind the work.</p>
+        <ul class="checklist">
+          <li>Free, no-pressure estimates</li>
+          <li>Residential and commercial properties</li>
+          <li>One team for design, installation and maintenance</li>
+          <li>Clear communication from quote to final walk-through</li>
+        </ul>
+      </div>
+      <div class="quote">
+        <p>“Whether you need a weekly mow or a brand-new yard, you get the same thing from us: a clean job, on time, at a fair price.”</p>
+        <cite>— JF Landscaping, Knoxville TN</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Get in touch</span>
+      <div class="big">Ready for a better-looking yard?</div>
+      <p style="color:#5a6153;margin-bottom:18px">Call or email today and we'll set up your free estimate.</p>
+      <a class="phone" href="tel:+18654553964">(865) 455-3964</a>
+    </div>
+    <div class="card">
+      <dl>
+        <dt>Phone</dt><dd><a href="tel:+18654553964">(865) 455-3964</a></dd>
+        <dt>Email</dt><dd><a href="mailto:contact@jflandscapingtn.com">contact@jflandscapingtn.com</a></dd>
+        <dt>Address</dt><dd>4925 Malta Rd, Knoxville, TN 37921</dd>
+        <dt>Estimates</dt><dd>Free on-site estimates</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© JF Landscaping — Knoxville, TN</span>
+    <span>Landscaping · Lawn Care · Hardscapes</span>
+  </div>
+</footer>
+</body>
+</html>
