@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Rock Yard — Natural Stone, Delivery &amp; Installation | Knoxville, TN</title>
+<meta name="description" content="The Rock Yard in Knoxville, TN: natural stone, boulders, gravel and landscape rock with delivery and professional installation across East Tennessee. Pick your own stone at our yard — call (865) 694-0002.">
+<style>
+  :root{
+    --slate:#1d2730; --slate-2:#27343f; --ink:#141c22; --stone:#e9e1d2; --sand:#d9a24b;
+    --sand-dark:#b9822f; --muted:#9fb0bd; --line:rgba(233,225,210,.16); --max:1120px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;background:var(--slate);color:var(--stone);line-height:1.55}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+  header{position:sticky;top:0;z-index:20;background:rgba(29,39,48,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;font-size:.95rem}
+  .brand svg{flex:0 0 auto}
+  .nav-links{display:flex;gap:22px;font-size:.92rem;color:var(--muted)}
+  .nav-links a:hover{color:var(--stone)}
+  .call-btn{display:inline-flex;align-items:center;gap:9px;background:var(--sand);color:var(--ink);font-weight:800;padding:11px 18px;border-radius:10px;white-space:nowrap;font-size:.95rem}
+  .call-btn:hover{background:var(--sand-dark)}
+  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center;padding:68px 0 60px}
+  .kicker{display:inline-block;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sand);font-weight:700;margin-bottom:14px}
+  h1{font-size:clamp(2.05rem,4.3vw,3.3rem);line-height:1.08;letter-spacing:-.02em;font-weight:850}
+  .hero p.lead{margin-top:18px;color:var(--muted);font-size:1.08rem;max-width:560px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+  .btn-ghost{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);padding:11px 18px;border-radius:10px;font-weight:700;color:var(--stone)}
+  .btn-ghost:hover{border-color:var(--sand);color:var(--sand)}
+  .hero-art{min-height:300px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--slate-2)}
+  .stat{padding:18px 20px;border-right:1px solid var(--line)}
+  .stat:last-child{border-right:0}
+  .stat b{display:block;font-size:1.05rem}
+  .stat span{font-size:.82rem;color:var(--muted)}
+  section{padding:64px 0}
+  h2{font-size:clamp(1.55rem,2.6vw,2.1rem);letter-spacing:-.01em;line-height:1.15}
+  .sub{color:var(--muted);margin-top:10px;max-width:640px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
+  .card{background:var(--slate-2);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .card .ico{width:42px;height:42px;border-radius:10px;background:rgba(217,162,75,.13);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+  .card h3{font-size:1.05rem;margin-bottom:8px}
+  .card p{font-size:.94rem;color:var(--muted)}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}
+  .steps{margin-top:26px;display:grid;gap:16px}
+  .step{display:flex;gap:14px;align-items:flex-start}
+  .step .n{flex:0 0 34px;height:34px;border-radius:50%;background:var(--sand);color:var(--ink);font-weight:800;display:flex;align-items:center;justify-content:center}
+  .step b{display:block}
+  .step span{color:var(--muted);font-size:.94rem}
+  .panel{background:var(--slate-2);border:1px solid var(--line);border-radius:16px;padding:28px}
+  .panel h3{font-size:1.15rem;margin-bottom:10px}
+  .panel ul{list-style:none;margin-top:14px;display:grid;gap:10px}
+  .panel li{display:flex;gap:10px;align-items:flex-start;color:var(--muted);font-size:.95rem}
+  .panel li svg{flex:0 0 auto;margin-top:3px}
+  .quote{border-left:3px solid var(--sand);padding:6px 0 6px 20px;margin-top:28px;font-size:1.05rem}
+  .quote footer{margin-top:10px;font-size:.88rem;color:var(--muted)}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+  .chip{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.86rem;color:var(--muted)}
+  .contact{background:var(--ink);border-top:1px solid var(--line)}
+  .contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;padding:54px 0}
+  .contact h2{color:var(--stone)}
+  .contact p{color:var(--muted);margin-top:10px;max-width:560px}
+  .contact-box{background:var(--slate-2);border:1px solid var(--line);border-radius:16px;padding:24px;display:grid;gap:12px}
+  .contact-box a{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.02rem}
+  .contact-box a:hover{color:var(--sand)}
+  .contact-box small{color:var(--muted);font-weight:400}
+  footer.site{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.85rem}
+  .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  @media (max-width:900px){
+    .hero-grid,.split,.contact-grid{grid-template-columns:1fr}
+    .cards{grid-template-columns:1fr 1fr}
+    .stats{grid-template-columns:1fr 1fr}
+    .stat:nth-child(2){border-right:0}
+    .nav-links{display:none}
+  }
+  @media (max-width:560px){.cards{grid-template-columns:1fr}.hero-art{min-height:200px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M3 22 L11 9 L17 16 L21 11 L27 22 Z" fill="#d9a24b"/><path d="M3 22 L11 9 L15 15 L9 22 Z" fill="#e9e1d2" opacity=".85"/><circle cx="23" cy="8" r="3" fill="#9fb0bd"/></svg>
+      The Rock Yard
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#offerings">Stone &amp; Services</a>
+      <a href="#pickyard">Pick Yard</a>
+      <a href="#how">How It Works</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="call-btn" href="tel:+18656940002">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      (865) 694-0002
+    </a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">Knoxville &amp; East Tennessee</span>
+        <h1>Natural stone, delivered and set — or pick your own out of the yard.</h1>
+        <p class="lead">The Rock Yard is your local source for boulders, gravel, flagstone and landscape rock. We deliver across East Tennessee and install everything we sell — from stream rock to retaining walls.</p>
+        <div class="hero-cta">
+          <a class="call-btn" href="tel:+18656940002">Call (865) 694-0002</a>
+          <a class="btn-ghost" href="#offerings">See what we carry →</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 520 380" width="100%" height="auto" role="img">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#27343f"/><stop offset="1" stop-color="#1d2730"/></linearGradient>
+            <linearGradient id="rockA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8d9aa5"/><stop offset="1" stop-color="#5c6a74"/></linearGradient>
+            <linearGradient id="rockB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c8b79a"/><stop offset="1" stop-color="#9a8663"/></linearGradient>
+          </defs>
+          <rect width="520" height="380" rx="18" fill="url(#sky)"/>
+          <circle cx="420" cy="72" r="34" fill="#d9a24b" opacity=".28"/>
+          <path d="M0 300 Q90 250 180 290 T360 280 T520 292 V380 H0 Z" fill="#141c22"/>
+          <path d="M40 302 Q80 225 150 240 Q205 250 232 300 Z" fill="url(#rockA)"/>
+          <path d="M70 300 Q110 258 155 268 Q186 275 204 300 Z" fill="#6f7d88" opacity=".7"/>
+          <path d="M212 302 Q252 212 322 226 Q380 238 404 302 Z" fill="url(#rockB)"/>
+          <path d="M252 302 Q282 254 322 258 Q356 262 374 302 Z" fill="#b09a76" opacity=".75"/>
+          <path d="M356 302 Q390 244 444 252 Q486 260 506 302 Z" fill="url(#rockA)"/>
+          <ellipse cx="280" cy="318" rx="34" ry="12" fill="#8d9aa5"/>
+          <ellipse cx="330" cy="330" rx="22" ry="9" fill="#c8b79a"/>
+          <ellipse cx="228" cy="334" rx="26" ry="10" fill="#9a8663"/>
+          <ellipse cx="388" cy="336" rx="18" ry="8" fill="#8d9aa5"/>
+          <ellipse cx="150" cy="332" rx="30" ry="11" fill="#5c6a74"/>
+          <ellipse cx="80" cy="338" rx="20" ry="8" fill="#c8b79a"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="stat"><b>Delivery &amp; install</b><span>on every order</span></div>
+    <div class="stat"><b>Pick yard</b><span>hand-pick your stone</span></div>
+    <div class="stat"><b>Local</b><span>Knoxville &amp; East TN</span></div>
+    <div class="stat"><b>One call</b><span>(865) 694-0002</span></div>
+  </div>
+
+  <section id="offerings">
+    <div class="wrap">
+      <span class="kicker">Stone &amp; Services</span>
+      <h2>Everything for the yard, the wall and the water feature.</h2>
+      <p class="sub">We stock natural stone for landscaping, building and hardscapes — and our crew installs what we sell.</p>
+      <div class="cards">
+        <div class="card">
+          <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d9a24b" stroke-width="2"><path d="M3 20 L9 8 L15 16 L19 10 L21 20 Z"/></svg></div>
+          <h3>Boulders &amp; Fieldstone</h3>
+          <p>Large landscape boulders, moss rock and fieldstone for retaining walls, berms and water features.</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d9a24b" stroke-width="2"><path d="M4 17 L12 4 L20 17 Z"/><path d="M8 17 L12 10 L16 17"/></svg></div>
+          <h3>Gravel &amp; Crushed Stone</h3>
+          <p>Driveways, walkways, French drains and dry creek beds — by the ton or the truckload.</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d9a24b" stroke-width="2"><rect x="3" y="4" width="8" height="7" rx="1"/><rect x="13" y="4" width="8" height="7" rx="1"/><rect x="3" y="13" width="8" height="7" rx="1"/><rect x="13" y="13" width="8" height="7" rx="1"/></svg></div>
+          <h3>Flagstone &amp; Pavers</h3>
+          <p>Tennessee flagstone and cut stone for patios, paths, steps and pool surrounds.</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d9a24b" stroke-width="2"><path d="M4 20 V8 L12 3 L20 8 V20"/><path d="M4 14 H20"/></svg></div>
+          <h3>Retaining Walls</h3>
+          <p>Engineered and dry-stacked walls built to hold grade and look right from both sides.</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d9a24b" stroke-width="2"><path d="M3 18 Q8 12 12 16 T21 16"/><path d="M3 21 H21"/></svg></div>
+          <h3>Water Features &amp; Riprap</h3>
+          <p>Stream rock, riprap and aquatic stone for ponds, creek banks and shoreline protection.</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#d9a24b" stroke-width="2"><path d="M2 16 V9 H9 V16 M2 12 H9"/><circle cx="16" cy="17" r="2"/><circle cx="20" cy="17" r="2"/><path d="M9 13 H14 L18 10 H20"/></svg></div>
+          <h3>Delivery &amp; Installation</h3>
+          <p>Dump-truck delivery on your schedule, and a crew to set stone exactly where it belongs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pickyard" style="background:var(--slate-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">Pick Yard</span>
+        <h2>Come dig through the pile. Take home the exact stones you want.</h2>
+        <p class="sub">One of the only yards in the area where you can walk the rock piles yourself — great for landscaping, terrariums, aquariums and one-of-a-kind pieces like fossilized wood.</p>
+        <div class="quote">
+          “The people that work here are so kind… one of the only rock providers in the area allowing a pick yard. Amazing for landscaping, terrarium and aquatic rock needs!”
+          <footer>— Sam, customer review</footer>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>Why Knoxville keeps choosing us</h3>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d9a24b" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg><span>Natural stone sourced for this region, not generic big-box rock.</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d9a24b" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg><span>Delivery and installation offered together — no chasing a second contractor.</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d9a24b" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg><span>Pick your own stone at the yard before you buy.</span></li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d9a24b" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg><span>Serving Knoxville and East Tennessee homeowners, builders and landscapers.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">How It Works</span>
+        <h2>Three steps from bare ground to finished stonework.</h2>
+        <div class="steps">
+          <div class="step"><div class="n">1</div><div><b>Call or stop by</b><span>Tell us the project — we’ll size the job and quote stone, delivery and install.</span></div></div>
+          <div class="step"><div class="n">2</div><div><b>Choose your stone</b><span>We bring samples, or meet us at the pick yard and load the truck.</span></div></div>
+          <div class="step"><div class="n">3</div><div><b>We deliver &amp; install</b><span>Truck arrives on schedule; the crew sets walls, paths and beds clean and finished.</span></div></div>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>Serving Knoxville &amp; East Tennessee</h3>
+        <p class="sub" style="margin-top:8px;font-size:.95rem">Delivery across the region — plus a yard where you can dig through the piles yourself.</p>
+        <div class="chips">
+          <span class="chip">Knoxville</span><span class="chip">East Tennessee</span><span class="chip">West Knoxville</span><span class="chip">Farragut</span><span class="chip">Maryville</span><span class="chip">Sevierville</span><span class="chip">Oak Ridge</span><span class="chip">Lenoir City</span>
+        </div>
+        <div style="margin-top:22px"><a class="call-btn" href="tel:+18656940002">Call (865) 694-0002</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <span class="kicker">Get Started</span>
+        <h2>Tell us about your project — we’ll get you a quote.</h2>
+        <p>Call or email with the kind of stone you need, roughly how much, and where the job is. We’ll tell you what we stock and set up delivery or an install visit.</p>
+      </div>
+      <div class="contact-box">
+        <a href="tel:+18656940002"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d9a24b" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>(865) 694-0002 <small>— call</small></a>
+        <a href="mailto:contact@therockyardknox.com"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d9a24b" stroke-width="2.2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>contact@therockyardknox.com</a>
+        <small>Knoxville &amp; East Tennessee · delivery &amp; installation available</small>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap foot">
+    <span>The Rock Yard — Natural Stone, Delivery &amp; Installation</span>
+    <span>Knoxville, TN · (865) 694-0002</span>
+  </div>
+</footer>
+</body>
+</html>
