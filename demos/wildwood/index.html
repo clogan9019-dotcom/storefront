@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wildwood Land Design — Landscape &amp; Hardscape Design-Build in Knoxville, TN</title>
+<meta name="description" content="Wildwood Land Design is Knoxville's full-service landscape and hardscape design-build firm since 2001: paver patios, retaining walls, landscape design, outdoor lighting, water features, drainage and irrigation. Call (865) 522-6220.">
+<style>
+  :root{
+    --ink:#222b24; --forest:#213a2c; --forest2:#2e503c; --cream:#f6f2e8; --paper:#fffdf8;
+    --terra:#b5713f; --terra-d:#9a5d30; --olive:#6f7b4e; --muted:#5d675f; --line:#e0d8c6;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  header{position:sticky;top:0;z-index:20;background:rgba(246,242,232,.96);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0}
+  .brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--forest);font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:21px}
+  .brand svg{flex:none}
+  .brand small{display:block;font-family:"Segoe UI",system-ui,sans-serif;font-weight:500;font-size:10.5px;letter-spacing:1.1px;text-transform:uppercase;color:var(--muted)}
+  .call{background:var(--forest);color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:8px;white-space:nowrap}
+  .call:hover{background:var(--forest2)}
+  .hero{background:var(--forest);color:#fff;position:relative;overflow:hidden}
+  .hero .wrap{position:relative;padding:68px 22px 64px}
+  .kicker{display:inline-block;border:1px solid rgba(255,255,255,.35);color:#e8dcc4;border-radius:999px;padding:5px 12px;font-size:12px;letter-spacing:.8px;text-transform:uppercase}
+  h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(32px,5vw,50px);line-height:1.08;margin:18px 0 12px;max-width:680px;font-weight:700}
+  .hero p{max-width:620px;color:#d6e2da;font-size:17px;margin:0 0 24px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 20px;border-radius:9px}
+  .btn.terra{background:var(--terra);color:#fff}
+  .btn.terra:hover{background:var(--terra-d)}
+  .btn.ghost{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+  .reed{position:absolute;right:-20px;bottom:-24px;opacity:.14}
+  .facts{background:var(--forest2);color:#fff}
+  .facts .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;padding:20px 22px;text-align:center}
+  .facts b{display:block;font-size:22px;font-family:Georgia,serif;color:#f0d9b5}
+  .facts span{font-size:13px;color:#c9d7cd}
+  section{padding:54px 0}
+  h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(25px,3.2vw,34px);line-height:1.15;margin:0 0 8px;color:var(--forest)}
+  .lead{color:var(--muted);max-width:660px;margin:0 0 28px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px 20px}
+  .card h3{margin:0 0 6px;font-size:17px;color:var(--forest)}
+  .card p{margin:0;color:var(--muted);font-size:14.5px}
+  .num{font-family:Georgia,serif;color:var(--terra);font-size:15px;font-weight:700;letter-spacing:.5px}
+  .split{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center}
+  .panel{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px}
+  .panel h3{margin:0 0 10px;color:var(--forest);font-family:Georgia,serif;font-size:21px}
+  .checks{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+  .checks li{padding-left:26px;position:relative;color:var(--muted);font-size:14.5px}
+  .checks li:before{content:"✓";position:absolute;left:0;top:0;color:var(--terra);font-weight:700}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+  .step{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--olive);border-radius:10px;padding:18px}
+  .step h3{margin:0 0 5px;font-size:16px;color:var(--forest)}
+  .step p{margin:0;color:var(--muted);font-size:14px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+  .chips li{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:13px}
+  .band{background:var(--forest);color:#fff;padding:46px 0}
+  .band .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+  .band h2{color:#fff;margin:0 0 4px}
+  .band p{margin:0;color:#c8d8cd}
+  .band .call{background:var(--terra);font-size:18px;padding:14px 22px}
+  footer{background:#18291f;color:#9fb3a5;font-size:13px;padding:22px 0}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+  @media (max-width:760px){.split{grid-template-columns:1fr}.reed{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#213a2c"/><path d="M18 5v26M18 12c-5-1-7-4-8-7 4 0 7 2 8 7zM18 12c5-1 7-4 8-7-4 0-7 2-8 7zM18 20c-5-1-7-4-8-7 4 0 7 2 8 7zM18 20c5-1 7-4 8-7-4 0-7 2-8 7z" stroke="#c8955f" stroke-width="1.8" fill="none"/></svg>
+      <span>Wildwood Land Design<small>Landscape &amp; Hardscape · Knoxville</small></span>
+    </a>
+    <a class="call" href="tel:+18655226220">(865) 522-6220</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <svg class="reed" width="380" height="380" viewBox="0 0 380 380" aria-hidden="true"><path d="M190 380V120M190 200c-40-10-60-40-70-80 35 0 60 25 70 80zM190 200c40-10 60-40 70-80-35 0-60 25-70 80zM190 280c-40-10-60-40-70-80 35 0 60 25 70 80zM190 280c40-10 60-40 70-80-35 0-60 25-70 80z" stroke="#fff" stroke-width="10" fill="none"/></svg>
+    <div class="wrap">
+      <span class="kicker">Design-Build · Serving Knoxville since 2001</span>
+      <h1>Your outdoor vision, fully realized.</h1>
+      <p>Wildwood Land Design is Knoxville's full-service landscape and hardscape design-build firm — one team for everything from paver patios and retaining walls to landscape design, outdoor lighting, drainage and irrigation.</p>
+      <div class="cta-row">
+        <a class="btn terra" href="tel:+18655226220">Call (865) 522-6220</a>
+        <a class="btn ghost" href="mailto:info@wildwoodlanddesign.com?subject=Consultation%20request%20%E2%80%94%20Wildwood%20Land%20Design">Request a consultation</a>
+      </div>
+    </div>
+  </div>
+  <div class="facts">
+    <div class="wrap">
+      <div><b>25+</b><span>Years in East Tennessee</span></div>
+      <div><b>100%</b><span>Custom design, every project</span></div>
+      <div><b>4.8</b><span>Houzz rating</span></div>
+      <div><b>One team</b><span>Every element of your outdoor space</span></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>What we do</h2>
+      <p class="lead">Creative ideas, custom designs and complete landscape construction — all handled in-house so your project comes together as one cohesive vision.</p>
+      <div class="grid">
+        <div class="card"><span class="num">01</span><h3>Hardscape design &amp; installation</h3><p>Paver patios, retaining walls, walkways, pool decks and driveways — built with precision block and paver craftsmanship that lasts.</p></div>
+        <div class="card"><span class="num">02</span><h3>Landscape design &amp; planting</h3><p>From master planning to full planting installation — trees, shrubs, sod, seasonal color, mulching and ongoing maintenance.</p></div>
+        <div class="card"><span class="num">03</span><h3>Outdoor lighting</h3><p>One of our specialties — architectural, landscape and pathway LED lighting systems designed to transform your property after dark.</p></div>
+        <div class="card"><span class="num">04</span><h3>Water features</h3><p>Custom ponds, pondless waterfalls and streams that bring movement and sound to the landscape.</p></div>
+        <div class="card"><span class="num">05</span><h3>Drainage solutions</h3><p>Drainage systems planned and installed to protect your landscape and your home from water problems.</p></div>
+        <div class="card"><span class="num">06</span><h3>Irrigation systems</h3><p>Irrigation design and installation to keep your landscape healthy and thriving through the East Tennessee summer.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <h2>One company. Every element.</h2>
+          <p class="lead">Founded in 2001 with deep roots in landscape design and horticulture, Wildwood Land Design has grown into one of East Tennessee's most trusted full-service design-build firms.</p>
+          <p style="color:var(--muted)">The advantage of working with one company across every discipline is simple: your outdoor space comes together as a unified design, not a patchwork of contractors.</p>
+        </div>
+        <div class="panel">
+          <h3>Request a consultation</h3>
+          <ul class="checks">
+            <li>Full-service landscape &amp; hardscape design-build</li>
+            <li>25+ years serving Knoxville and East Tennessee</li>
+            <li>4.8 Houzz rating</li>
+            <li>Hardscape, landscape, lighting, water, drainage &amp; irrigation</li>
+            <li>We respond within 24 hours</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <p class="lead">From first conversation to finished project.</p>
+      <div class="steps">
+        <div class="step"><h3>Consultation</h3><p>We visit the property, listen to what you want and talk through the possibilities.</p></div>
+        <div class="step"><h3>Custom design</h3><p>A design tailored to your property, your budget and how you use your outdoor space.</p></div>
+        <div class="step"><h3>Construction</h3><p>Our in-house team builds every element — hardscape, landscape, lighting, water, drainage and irrigation.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <h2>Service area</h2>
+      <ul class="chips">
+        <li>Knoxville</li><li>Farragut</li><li>West Knoxville</li><li>Maryville</li><li>Alcoa</li><li>Oak Ridge</li><li>Lenoir City</li><li>and surrounding East Tennessee</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="band">
+    <div class="wrap">
+      <div>
+        <h2>Ready to fully realize your outdoor space?</h2>
+        <p>Call or email Wildwood Land Design — we respond within 24 hours.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+        <a class="call" href="tel:+18655226220">(865) 522-6220</a>
+        <a class="btn ghost" href="mailto:info@wildwoodlanddesign.com">info@wildwoodlanddesign.com</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Wildwood Land Design · 155 Fox Road, Knoxville, TN 37922</span>
+    <span>Landscape &amp; Hardscape Design-Build · 25+ years in East Tennessee</span>
+  </div>
+</footer>
+</body>
+</html>

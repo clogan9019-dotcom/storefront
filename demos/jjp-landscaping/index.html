@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JJP Landscaping — Custom Outdoor Living, Hardscapes &amp; Landscaping in Knoxville, TN</title>
+<meta name="description" content="JJP Landscaping designs and builds custom outdoor living spaces across Knoxville and East Tennessee: patios, retaining walls, outdoor kitchens, decks, fencing, landscape design and installation, sod, drainage and lighting. Free estimate: (865) 253-8172.">
+<style>
+  :root{
+    --ink:#1c2420; --pine:#1f3330; --sage:#5f815f; --sage-l:#eaf0e7; --paper:#fbfaf6; --white:#fff;
+    --gold:#c9a35a; --muted:#5f6b64; --line:#dfe4dc;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  header{position:sticky;top:0;z-index:20;background:rgba(251,250,246,.96);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0}
+  .brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--pine);font-weight:800;font-size:20px;letter-spacing:.2px}
+  .brand svg{flex:none}
+  .brand small{display:block;font-weight:500;font-size:10.5px;letter-spacing:1.1px;text-transform:uppercase;color:var(--muted)}
+  .call{background:var(--pine);color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:8px;white-space:nowrap}
+  .call:hover{background:#2b4944}
+  .hero{background:linear-gradient(160deg,#1f3330 0%,#2c4a44 55%,#3d6157 100%);color:#fff;position:relative;overflow:hidden}
+  .hero .wrap{position:relative;padding:70px 22px 66px}
+  .kicker{display:inline-block;border:1px solid rgba(201,163,90,.75);color:#e9cf9c;border-radius:999px;padding:5px 12px;font-size:12px;letter-spacing:.8px;text-transform:uppercase}
+  h1{font-size:clamp(32px,5vw,50px);line-height:1.08;margin:18px 0 12px;max-width:720px;letter-spacing:-.5px}
+  .hero p{max-width:620px;color:#d7e3df;font-size:17px;margin:0 0 24px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 20px;border-radius:9px}
+  .btn.gold{background:var(--gold);color:#1c2420}
+  .btn.gold:hover{background:#d7b26a}
+  .btn.ghost{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+  .plan{position:absolute;right:-40px;top:10px;opacity:.12}
+  .ticker{background:var(--sage-l);border-bottom:1px solid var(--line)}
+  .ticker .wrap{display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:center;padding:12px 22px;font-size:14px;font-weight:600;color:var(--pine);text-align:center}
+  section{padding:54px 0}
+  h2{font-size:clamp(25px,3.2vw,34px);line-height:1.15;margin:0 0 8px;letter-spacing:-.3px;color:var(--pine)}
+  .lead{color:var(--muted);max-width:660px;margin:0 0 28px}
+  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .col{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:24px 22px}
+  .col h3{margin:0 0 10px;font-size:19px;color:var(--pine)}
+  .col ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;color:var(--muted);font-size:14.5px}
+  .col li{padding-left:18px;position:relative}
+  .col li:before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--sage)}
+  .split{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center}
+  .panel{background:var(--pine);color:#fff;border-radius:14px;padding:28px}
+  .panel h3{margin:0 0 10px;font-size:21px;color:#e9cf9c}
+  .panel p{margin:0 0 14px;color:#cfdedb;font-size:15px}
+  .checks{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+  .checks li{padding-left:26px;position:relative;color:#dbe7e4;font-size:14.5px}
+  .checks li:before{content:"✓";position:absolute;left:0;top:0;color:var(--gold);font-weight:700}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+  .step{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .step span{display:inline-block;background:var(--sage-l);color:var(--pine);border-radius:6px;padding:2px 9px;font-size:12px;font-weight:700;letter-spacing:.8px;margin-bottom:9px}
+  .step h3{margin:0 0 5px;font-size:16px;color:var(--pine)}
+  .step p{margin:0;color:var(--muted);font-size:14px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+  .chips li{background:var(--white);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:13px}
+  .band{background:var(--pine);color:#fff;padding:46px 0}
+  .band .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+  .band h2{color:#fff;margin:0 0 4px}
+  .band p{margin:0;color:#c9d8d5}
+  .band .call{background:var(--gold);color:#1c2420;font-size:18px;padding:14px 22px}
+  footer{background:#16211f;color:#9fb2ae;font-size:13px;padding:22px 0}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+  @media (max-width:760px){.split{grid-template-columns:1fr}.plan{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#1f3330"/><path d="M7 25c4-1 6-4 7-8 4 1 7-1 9-5 3 6 2 11-3 14-5 3-10 2-13-1z" fill="#8fb08a"/><path d="M23 11c2-2 5-3 7-3-1 3-3 5-6 6" fill="#c9a35a"/></svg>
+      <span>JJP Landscaping<small>Knoxville &amp; East Tennessee</small></span>
+    </a>
+    <a class="call" href="tel:+18652538172">(865) 253-8172</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <svg class="plan" width="380" height="380" viewBox="0 0 380 380" aria-hidden="true"><rect x="40" y="40" width="300" height="300" rx="20" fill="none" stroke="#fff" stroke-width="8"/><path d="M40 200h300M200 40v300" stroke="#fff" stroke-width="4"/><circle cx="200" cy="200" r="46" fill="none" stroke="#fff" stroke-width="8"/></svg>
+    <div class="wrap">
+      <span class="kicker">Design · Build · Enjoy</span>
+      <h1>Custom outdoor living spaces in Knoxville &amp; East Tennessee.</h1>
+      <p>JJP Landscaping designs and builds landscapes around how you actually want to live outside — hardscapes, outdoor living, landscape design and installation, sod, drainage and lighting. Free estimates.</p>
+      <div class="cta-row">
+        <a class="btn gold" href="tel:+18652538172">Call (865) 253-8172</a>
+        <a class="btn ghost" href="mailto:Jose@JJPLandscaping.com?subject=Free%20estimate%20%E2%80%94%20JJP%20Landscaping">Request a free estimate</a>
+      </div>
+    </div>
+  </div>
+  <div class="ticker">
+    <div class="wrap">
+      <span>Landscape Design &amp; Installation</span>
+      <span>Decks</span>
+      <span>Hardscapes</span>
+      <span>Irrigation</span>
+      <span>Lighting</span>
+      <span>Retaining Walls</span>
+      <span>Water Features</span>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>Our services</h2>
+      <p class="lead">From a welcoming front entrance to a private backyard retreat — one team for every part of the project.</p>
+      <div class="cols">
+        <div class="col">
+          <h3>Hardscaping</h3>
+          <ul>
+            <li>Patios</li><li>Driveways</li><li>Walkways</li><li>Retaining walls</li><li>Sitting walls</li><li>Water features</li><li>Boulders</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h3>Outdoor living</h3>
+          <ul>
+            <li>Outdoor kitchens</li><li>Firepits</li><li>Structures</li><li>Saunas</li><li>Fencing</li><li>Decking</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h3>Landscaping</h3>
+          <ul>
+            <li>Landscape design &amp; installation</li><li>Landscape renovation</li><li>Hedge &amp; shrub trimming</li><li>Sod installation</li><li>Drainage</li><li>Lighting</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <h2>From concept to installation</h2>
+          <p class="lead">We create landscapes built around how you want to live outside — whether you're starting from a blank slate or have a clear vision.</p>
+          <p style="color:var(--muted)">If your landscape feels tired or outdated, our renovation services rework existing beds, refresh plantings and reshape the layout to give your property a polished, updated look that adds lasting value. Every project gets the same craftsmanship and attention to detail.</p>
+          <div class="steps" style="margin-top:22px">
+            <div class="step"><span>BEFORE</span><h3>Free estimate</h3><p>Tell us about your property and what you'd like to change.</p></div>
+            <div class="step"><span>DURING</span><h3>Design &amp; build</h3><p>We plan the space and build it with our own crew.</p></div>
+            <div class="step"><span>AFTER</span><h3>Enjoy &amp; maintain</h3><p>Clear care instructions — and maintenance available whenever you need it.</p></div>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Why JJP Landscaping</h3>
+          <p>Custom landscape design and renovation built for the way you live.</p>
+          <ul class="checks">
+            <li>Design, hardscape, outdoor living &amp; landscaping in-house</li>
+            <li>Residential &amp; commercial properties</li>
+            <li>Quality materials and proven techniques</li>
+            <li>Clear care instructions and maintenance options</li>
+            <li>Free estimates across Knoxville &amp; East Tennessee</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <h2>Service area</h2>
+      <ul class="chips">
+        <li>Knoxville</li><li>Maryville</li><li>Alcoa</li><li>Farragut</li><li>Lenoir City</li><li>Oak Ridge</li><li>Townsend</li><li>Walland</li><li>Wears Valley</li><li>Friendsville</li><li>Louisville</li><li>Rockford</li><li>Tellico Village</li><li>Seymour</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="band">
+    <div class="wrap">
+      <div>
+        <h2>Let's build the outdoor space you've been picturing.</h2>
+        <p>Call or email JJP Landscaping for a free estimate.</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+        <a class="call" href="tel:+18652538172">(865) 253-8172</a>
+        <a class="btn ghost" href="mailto:Jose@JJPLandscaping.com">Jose@JJPLandscaping.com</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 JJP Landscaping, LLC · Knoxville, TN</span>
+    <span>Hardscapes · Outdoor Living · Landscaping</span>
+  </div>
+</footer>
+</body>
+</html>
