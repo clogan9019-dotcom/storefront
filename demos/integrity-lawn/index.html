@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Integrity Lawn &amp; Landscaping | Knoxville TN Landscaping Company</title>
+<meta name="description" content="Integrity Lawn & Landscaping is a Knoxville, TN landscaping company with nearly 30 years of experience — landscape design, outdoor living, maintenance and material hauling for residential and commercial properties. Call (865) 687-1036.">
+<style>
+  :root{--forest:#1d3a2d;--forest-2:#132a20;--brass:#c9a24a;--ivory:#f7f4ee;--ink:#1e2621;--muted:#5f6b62;--line:#e4ded1}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  header{position:sticky;top:0;z-index:20;background:rgba(19,42,32,.97);color:#fff}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0}
+  .brand{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:1.12rem;line-height:1.15}
+  .brand small{display:block;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-weight:500;font-size:.72rem;letter-spacing:.7px;text-transform:uppercase;opacity:.75}
+  .callbtn{background:var(--brass);color:#1c1508;text-decoration:none;font-weight:800;padding:10px 16px;border-radius:999px;white-space:nowrap;font-size:.93rem}
+  .hero{background:linear-gradient(180deg,#132a20 0%,#1d3a2d 100%);color:#fff;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.12fr .88fr;gap:30px;align-items:center;padding-top:58px;padding-bottom:62px}
+  .kicker{display:inline-block;border:1px solid rgba(201,162,74,.6);color:#e8cd8c;font-weight:700;font-size:.77rem;letter-spacing:1.2px;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:16px}
+  h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2rem,4.3vw,3.05rem);line-height:1.08;margin:0 0 16px;letter-spacing:-.4px}
+  .hero p{font-size:1.08rem;color:#d5e2d9;max-width:34em;margin:0 0 24px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;text-decoration:none;font-weight:800;padding:13px 20px;border-radius:10px}
+  .btn-primary{background:var(--brass);color:#1c1508}
+  .btn-ghost{border:1.5px solid rgba(255,255,255,.38);color:#fff}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}
+  .stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:14px}
+  .stat b{display:block;font-family:Georgia,serif;font-size:1.5rem;color:var(--brass);line-height:1.1}
+  .stat span{font-size:.8rem;color:#c3d3c8;letter-spacing:.2px}
+  .art{width:100%;height:auto;display:block}
+  section{padding:64px 0}
+  h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.5rem,2.6vw,2.05rem);margin:0 0 8px}
+  .lede{color:var(--muted);max-width:46em;margin:0 0 30px}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+  .panel h3{font-family:Georgia,serif;font-size:1.25rem;margin:0 0 4px}
+  .panel .sub{color:var(--muted);font-size:.9rem;margin:0 0 16px}
+  .svc{display:grid;gap:10px}
+  .svc div{display:flex;gap:11px;align-items:flex-start;padding:11px 12px;background:#faf8f2;border:1px solid var(--line);border-radius:10px;font-size:.95rem}
+  .svc b{flex:0 0 22px;height:22px;border-radius:50%;background:var(--forest);color:#fff;font-size:.72rem;display:flex;align-items:center;justify-content:center}
+  .alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .step{background:#f8f5ee;border:1px solid var(--line);border-radius:14px;padding:18px}
+  .step .n{font-family:Georgia,serif;font-size:1.9rem;color:var(--brass);line-height:1}
+  .step b{display:block;margin:8px 0 4px}
+  .step span{color:var(--muted);font-size:.9rem}
+  .quote{background:var(--forest);color:#fff;border-radius:18px;padding:30px;margin-top:28px}
+  .quote p{font-family:Georgia,serif;font-size:1.35rem;line-height:1.35;margin:0 0 10px;color:#f0e6cf}
+  .quote span{color:#bfd2c5;font-size:.88rem}
+  .contact{background:var(--forest-2);color:#fff}
+  .contact .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+  .contact h2{color:#fff}
+  .contact p{color:#c5d5ca}
+  .contact .big{font-size:clamp(1.7rem,3vw,2.25rem);font-weight:800;color:var(--brass);text-decoration:none;display:inline-block;margin:6px 0}
+  .contact .meta{color:#b5c9bc;font-size:.95rem;margin-top:8px}
+  .box{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:22px}
+  footer{background:#0d2018;color:#9ab4a4;font-size:.85rem;padding:22px 0}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+  @media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.cols{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}.contact .wrap{grid-template-columns:1fr}.art{max-width:360px}}
+  @media (max-width:520px){.steps{grid-template-columns:1fr}.brand small{display:none}.stats{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <div class="brand">Integrity Lawn &amp; Landscaping<small>Knoxville, TN · Since 1997</small></div>
+    <a class="callbtn" href="tel:+18656871036">Schedule a consultation</a>
+  </div>
+</header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Residential &amp; Commercial Landscaping</span>
+      <h1>Premium landscaping in Knoxville, built on nearly 30 years of trust.</h1>
+      <p>From landscape design and outdoor living to full commercial grounds maintenance — Integrity treats your landscaping project as if it were our own.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="tel:+18656871036">Call (865) 687-1036</a>
+        <a class="btn btn-ghost" href="mailto:integritylawn@bellsouth.net?subject=Landscaping%20consultation%20request">Request a consultation</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>~30 yrs</b><span>In Knoxville landscaping</span></div>
+        <div class="stat"><b>2 lines</b><span>Residential &amp; commercial</span></div>
+        <div class="stat"><b>Design → care</b><span>One team, start to finish</span></div>
+      </div>
+    </div>
+    <div>
+      <svg class="art" viewBox="0 0 420 320" role="img" aria-label="Landscaped home illustration">
+        <rect width="420" height="320" rx="20" fill="#254a39"/>
+        <circle cx="338" cy="66" r="32" fill="#c9a24a" opacity=".85"/>
+        <path d="M0 250 Q110 222 215 240 T420 232 L420 320 L0 320 Z" fill="#2e5945"/>
+        <g>
+          <rect x="120" y="146" width="180" height="96" rx="4" fill="#f4efe4"/>
+          <path d="M104 150 L210 84 L316 150 Z" fill="#c9a24a"/>
+          <rect x="146" y="176" width="36" height="40" rx="3" fill="#93b7a2"/>
+          <rect x="240" y="176" width="36" height="40" rx="3" fill="#93b7a2"/>
+          <rect x="196" y="192" width="30" height="50" rx="3" fill="#132a20"/>
+        </g>
+        <g fill="#6fa284"><circle cx="78" cy="212" r="24"/><circle cx="58" cy="238" r="17"/><circle cx="342" cy="214" r="22"/><circle cx="364" cy="240" r="16"/></g>
+        <path d="M100 268 L320 268" stroke="#c9a24a" stroke-width="5" stroke-linecap="round"/>
+        <path d="M118 258 L154 292 M148 258 L184 292 M178 258 L214 292 M208 258 L244 292 M238 258 L274 292 M268 258 L304 292" stroke="#3f6c57" stroke-width="3" opacity=".55"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Two full-service teams, one standard</h2>
+    <p class="lede">Whether it's a backyard redesign or year-round grounds care for a commercial property, the same crew handles design, installation and maintenance.</p>
+    <div class="cols">
+      <div class="panel">
+        <h3>Residential Services</h3>
+        <p class="sub">For Knoxville-area homeowners</p>
+        <div class="svc">
+          <div><b>1</b><span><strong>Landscape Design</strong> — custom plans that fit how you live outdoors.</span></div>
+          <div><b>2</b><span><strong>Outdoor Living</strong> — patios, walls, fire features and gathering spaces.</span></div>
+          <div><b>3</b><span><strong>Landscape Maintenance</strong> — beds, pruning, mulching and seasonal care.</span></div>
+          <div><b>4</b><span><strong>Material Hauling</strong> — mulch, soil, stone and gravel delivered and placed.</span></div>
+        </div>
+      </div>
+      <div class="panel">
+        <h3>Commercial Services</h3>
+        <p class="sub">For offices, HOAs and facilities</p>
+        <div class="svc">
+          <div><b>1</b><span><strong>Landscape Design &amp; Construction</strong> — new builds and complete renovations.</span></div>
+          <div><b>2</b><span><strong>Landscape Maintenance</strong> — dependable grounds care on a schedule.</span></div>
+          <div><b>3</b><span><strong>Mechanical Paver Installation</strong> — hardscapes built to last.</span></div>
+          <div><b>4</b><span><strong>Material Hauling</strong> — bulk material logistics handled.</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="quote">
+      <p>"We treat your landscaping project as if it were our own."</p>
+      <span>— Integrity Lawn &amp; Landscaping</span>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>How a project runs</h2>
+    <p class="lede">From the first walk-through to the final cleanup.</p>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><b>Consultation</b><span>Walk the property, talk goals and budget.</span></div>
+      <div class="step"><div class="n">2</div><b>Design</b><span>A plan that fits the space and the way you use it.</span></div>
+      <div class="step"><div class="n">3</div><b>Build</b><span>Installation by the same team, done clean.</span></div>
+      <div class="step"><div class="n">4</div><b>Maintain</b><span>Seasonal care to keep it looking its best.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="wrap">
+    <div>
+      <h2>Schedule a consultation</h2>
+      <p>Call or email to talk through your project.</p>
+      <a class="big" href="tel:+18656871036">(865) 687-1036</a>
+      <div class="meta">Integrity Lawn &amp; Landscaping · Knoxville, TN<br><a href="mailto:integritylawn@bellsouth.net" style="color:#e8cd8c">integritylawn@bellsouth.net</a></div>
+    </div>
+    <div class="box">
+      <b style="display:block;margin-bottom:6px">Nearly 30 years in Knoxville</b>
+      <span style="color:#c5d5ca">Residential and commercial landscaping, design, installation and maintenance — one local team.</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Integrity Lawn &amp; Landscaping · Knoxville, TN</span>
+    <span>Landscape Design · Outdoor Living · Maintenance · Material Hauling</span>
+  </div>
+</footer>
+
+</body>
+</html>

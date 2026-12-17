@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greenbelt Handyman LLC | Maryville, TN Handyman & Home Repair</title>
+<meta name="description" content="Greenbelt Handyman LLC serves Maryville, Alcoa and Blount County with home repair, carpentry, plumbing, painting and electrical work. Locally owned by Chad Moye. Call or text 865-233-6663 for a free estimate.">
+<style>
+  :root{--pine:#1f4034;--pine-2:#163025;--sage:#8fb89a;--tan:#d8a35c;--cream:#f6f3ec;--ink:#1c2622;--muted:#5d6b64}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  header{position:sticky;top:0;z-index:20;background:rgba(22,48,37,.96);color:#fff;backdrop-filter:blur(6px)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+  .brand{font-weight:800;letter-spacing:.2px;font-size:1.05rem;line-height:1.2}
+  .brand small{display:block;font-weight:500;opacity:.75;font-size:.75rem;letter-spacing:.4px}
+  .callbtn{background:var(--tan);color:#1a1408;font-weight:800;text-decoration:none;padding:10px 16px;border-radius:999px;white-space:nowrap;font-size:.95rem}
+  .hero{background:linear-gradient(180deg,#163025 0%,#1f4034 100%);color:#fff;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center;padding-top:56px;padding-bottom:60px}
+  .kicker{display:inline-block;background:rgba(216,163,92,.18);border:1px solid rgba(216,163,92,.55);color:#f2cf9b;font-weight:700;font-size:.78rem;letter-spacing:1.2px;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:16px}
+  h1{font-size:clamp(2rem,4.4vw,3.15rem);line-height:1.08;margin:0 0 16px;letter-spacing:-.6px}
+  .hero p{font-size:1.1rem;color:#d7e5dc;max-width:34em;margin:0 0 24px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-block;text-decoration:none;font-weight:800;padding:13px 20px;border-radius:10px}
+  .btn-primary{background:var(--tan);color:#1a1408}
+  .btn-ghost{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+  .facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .fact{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:7px 12px;border-radius:999px;font-size:.85rem;font-weight:600}
+  .art{width:100%;height:auto;display:block;filter:drop-shadow(0 12px 24px rgba(0,0,0,.25))}
+  section{padding:64px 0}
+  h2{font-size:clamp(1.5rem,2.6vw,2.05rem);margin:0 0 8px;letter-spacing:-.3px}
+  .lede{color:var(--muted);max-width:46em;margin:0 0 30px}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .card{background:#fff;border:1px solid #e4e0d6;border-radius:14px;padding:20px}
+  .card h3{margin:10px 0 6px;font-size:1.02rem}
+  .card p{margin:0;color:var(--muted);font-size:.92rem}
+  .ico{width:34px;height:34px;border-radius:9px;background:#e8f0ea;display:flex;align-items:center;justify-content:center;color:var(--pine);font-weight:800}
+  .alt{background:#fff;border-top:1px solid #e4e0d6;border-bottom:1px solid #e4e0d6}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+  .steps{counter-reset:s;display:grid;gap:14px}
+  .step{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid #e4e0d6;border-radius:12px;padding:16px}
+  .num{flex:0 0 34px;height:34px;border-radius:50%;background:var(--pine);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+  .step b{display:block;margin-bottom:2px}
+  .step span{color:var(--muted);font-size:.93rem}
+  .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+  .chip{background:#e8f0ea;border-radius:999px;padding:7px 13px;font-size:.88rem;font-weight:600;color:var(--pine-2)}
+  .quote{background:var(--pine-2);color:#fff;border-radius:16px;padding:26px}
+  .quote p{margin:0 0 14px;font-size:1.05rem;color:#dcebe2}
+  .quote .who{font-size:.86rem;color:#a9c4b5}
+  .contact{background:var(--pine-2);color:#fff}
+  .contact .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+  .contact h2{color:#fff}
+  .contact p{color:#c9dccf}
+  .contact .big{font-size:clamp(1.7rem,3vw,2.3rem);font-weight:800;color:var(--tan);text-decoration:none;display:inline-block;margin:6px 0 4px}
+  .contact .meta{color:#b9d0c0;font-size:.95rem;margin-top:10px}
+  footer{background:#10241b;color:#9db8a7;font-size:.85rem;padding:22px 0}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+  @media (max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-top:40px}.grid{grid-template-columns:repeat(2,1fr)}.two,.contact .wrap{grid-template-columns:1fr}.art{max-width:360px}}
+  @media (max-width:520px){.grid{grid-template-columns:1fr}.callbtn{padding:9px 12px;font-size:.86rem}.brand small{display:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <div class="brand">Greenbelt Handyman LLC<small>Maryville, TN · Home repair & maintenance</small></div>
+    <a class="callbtn" href="tel:+18652336663">Call or text (865) 233-6663</a>
+  </div>
+</header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Locally owned · Licensed &amp; insured</span>
+      <h1>Handyman work in Maryville that's done right the first time.</h1>
+      <p>Greenbelt Handyman LLC handles home repairs, carpentry, plumbing, painting and electrical work across Maryville, Alcoa and Blount County. Owner Chad Moye personally handles each project.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="tel:+18652336663">Call or text 865-233-6663</a>
+        <a class="btn btn-ghost" href="mailto:greenbelthandyman@gmail.com?subject=Handyman%20quote%20request">Email a quote request</a>
+      </div>
+      <div class="facts">
+        <span class="fact">Free estimates</span>
+        <span class="fact">Text photos for a faster quote</span>
+        <span class="fact">Residential &amp; rental properties</span>
+        <span class="fact">Maryville · Alcoa · Blount County</span>
+      </div>
+    </div>
+    <div>
+      <svg class="art" viewBox="0 0 420 320" role="img" aria-label="House and greenbelt illustration">
+        <rect x="0" y="0" width="420" height="320" rx="18" fill="#24483a"/>
+        <circle cx="330" cy="70" r="34" fill="#d8a35c" opacity=".9"/>
+        <path d="M0 250 Q110 200 210 240 T420 230 L420 320 L0 320 Z" fill="#2f5a47"/>
+        <path d="M40 250 Q150 214 260 244 T420 236" stroke="#5c8a72" stroke-width="3" fill="none" opacity=".7"/>
+        <g>
+          <rect x="140" y="150" width="150" height="96" rx="4" fill="#f6f3ec"/>
+          <path d="M126 154 L215 92 L304 154 Z" fill="#d8a35c"/>
+          <rect x="160" y="178" width="34" height="34" rx="3" fill="#8fb89a"/>
+          <rect x="238" y="178" width="34" height="34" rx="3" fill="#8fb89a"/>
+          <rect x="200" y="196" width="30" height="50" rx="3" fill="#1f4034"/>
+          <rect x="252" y="102" width="18" height="40" fill="#f6f3ec"/>
+        </g>
+        <path d="M30 286 Q120 268 220 284 T400 278" stroke="#5c8a72" stroke-width="4" fill="none"/>
+        <g fill="#8fb89a"><circle cx="70" cy="252" r="14"/><circle cx="96" cy="262" r="10"/><circle cx="348" cy="244" r="13"/><circle cx="372" cy="256" r="9"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>What Chad can fix for you</h2>
+    <p class="lede">One local handyman for the small jobs, the punch list and the projects that keep getting put off.</p>
+    <div class="grid">
+      <div class="card"><div class="ico">1</div><h3>Home Repair</h3><p>Doors, trim, drywall patches, fixtures and the odd jobs around the house.</p></div>
+      <div class="card"><div class="ico">2</div><h3>Carpentry</h3><p>Shelving, framing, decks, railings and custom woodwork.</p></div>
+      <div class="card"><div class="ico">3</div><h3>Plumbing</h3><p>Faucets, toilets, leaks and basic plumbing repairs.</p></div>
+      <div class="card"><div class="ico">4</div><h3>Painting</h3><p>Interior and exterior touch-ups, trim and full room repaints.</p></div>
+      <div class="card"><div class="ico">5</div><h3>Electrical</h3><p>Light fixtures, switches, outlets and simple electrical work.</p></div>
+      <div class="card"><div class="ico">6</div><h3>Property Maintenance</h3><p>Ongoing upkeep for homes, rentals and small commercial properties.</p></div>
+      <div class="card"><div class="ico">7</div><h3>Rental Maintenance</h3><p>Turnover repairs and tenant fixes for landlords in Blount County.</p></div>
+      <div class="card"><div class="ico">8</div><h3>Commercial Maintenance</h3><p>Light repairs and maintenance for local businesses.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap two">
+    <div>
+      <h2>A local handyman who shows up.</h2>
+      <p class="lede">Greenbelt Handyman is named after the Greenbelt Park in Maryville — a fitting name for a business built on neighbors helping neighbors.</p>
+      <p style="color:#1c2622;margin-top:-16px">Chad Moye has years of hands-on experience and handles every project personally — which means clear communication, fair quotes and work that's done right. If a job needs a photo to price it quickly, just text one over.</p>
+      <div class="quote">
+        <p>"Free estimates and straightforward answers. Text photos of the job and you'll get a quote back faster."</p>
+        <div class="who">Greenbelt Handyman LLC · Maryville, TN</div>
+      </div>
+    </div>
+    <div>
+      <h2 style="font-size:1.3rem">How it works</h2>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><div><b>Call, text or email</b><span>Tell Chad what needs doing — photos help.</span></div></div>
+        <div class="step"><div class="num">2</div><div><b>Get a free estimate</b><span>A clear price back by text or email.</span></div></div>
+        <div class="step"><div class="num">3</div><div><b>Schedule the work</b><span>Pick a time that works for you.</span></div></div>
+        <div class="step"><div class="num">4</div><div><b>Done right</b><span>Clean, careful work — and a follow-up to make sure it's right.</span></div></div>
+      </div>
+      <h2 style="font-size:1.3rem;margin-top:30px">Areas served</h2>
+      <div class="chips">
+        <span class="chip">Maryville</span><span class="chip">Alcoa</span><span class="chip">Louisville</span><span class="chip">Friendsville</span><span class="chip">Walland</span><span class="chip">Townsend</span><span class="chip">Blount County</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="wrap">
+    <div>
+      <h2>Ready for a free estimate?</h2>
+      <p>Call or text, or email a few photos of the project.</p>
+      <a class="big" href="tel:+18652336663">(865) 233-6663</a>
+      <div class="meta">
+        <a href="mailto:greenbelthandyman@gmail.com" style="color:#d8a35c">greenbelthandyman@gmail.com</a><br>
+        1509 Jett Rd, Maryville, TN 37804
+      </div>
+    </div>
+    <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:22px">
+      <b style="display:block;margin-bottom:6px">Fastest quote: text a photo</b>
+      <span style="color:#c9dccf">Send a picture of the job to <a href="sms:+18652336663" style="color:#d8a35c">(865) 233-6663</a> and Chad will reply with a quote.</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Greenbelt Handyman LLC · Maryville, TN</span>
+    <span>Locally owned by Chad Moye · Licensed &amp; insured</span>
+  </div>
+</footer>
+
+</body>
+</html>
