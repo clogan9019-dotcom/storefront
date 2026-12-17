@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B&B Tree Management | Veteran-Owned Vegetation Management &amp; ROW Clearing in Tennessee</title>
+<meta name="description" content="B&B Tree Management is a veteran-owned SDVOSB vegetation management and right-of-way clearing contractor serving federal agencies, utilities, municipalities and construction contractors across Tennessee. Emergency tree service, land clearing and forestry mulching.">
+<style>
+  :root{--bg:#0f2119;--bg2:#132b20;--card:#183528;--line:#22493a;--ink:#eef3ec;--mut:#a8bfb0;--acc:#e07a2f;--acc2:#f0a35c;--cream:#f4efe4}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+  header{position:sticky;top:0;z-index:10;background:rgba(15,33,25,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+  .hrow{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.4px;font-size:1.02rem}
+  .brand svg{flex:0 0 auto}
+  nav{display:flex;gap:18px;font-size:.92rem;color:var(--mut)}
+  nav a{text-decoration:none}
+  nav a:hover{color:var(--cream)}
+  .callbtn{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#1a1206;font-weight:800;padding:10px 16px;border-radius:999px;text-decoration:none;white-space:nowrap;font-size:.95rem}
+  .callbtn:hover{background:var(--acc2)}
+  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#10271d 0%,#0f2119 100%)}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center;padding:64px 22px 58px}
+  .kicker{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;letter-spacing:1.4px;text-transform:uppercase;color:var(--acc2);font-weight:700;margin-bottom:14px}
+  .kicker span{width:26px;height:2px;background:var(--acc)}
+  h1{font-size:2.45rem;line-height:1.12;margin:0 0 16px;letter-spacing:-.5px}
+  .hero p.lead{font-size:1.08rem;color:var(--mut);max-width:560px;margin:0 0 26px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .ghost{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);padding:10px 16px;border-radius:999px;text-decoration:none;color:var(--cream);font-weight:600;font-size:.95rem}
+  .ghost:hover{border-color:var(--acc)}
+  .heroart{background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:18px}
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:26px 0}
+  .fact{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .fact b{display:block;font-size:.96rem}
+  .fact small{color:var(--mut);font-size:.82rem}
+  section{padding:52px 0}
+  h2{font-size:1.7rem;margin:0 0 8px;letter-spacing:-.3px}
+  .sub{color:var(--mut);margin:0 0 26px;max-width:640px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card h3{margin:0 0 6px;font-size:1.04rem}
+  .card p{margin:0;color:var(--mut);font-size:.92rem}
+  .icon{width:34px;height:34px;margin-bottom:12px;display:block}
+  .serve{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .serve div{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:16px 14px;font-weight:600;font-size:.94rem}
+  .serve small{display:block;color:var(--mut);font-weight:400;margin-top:4px;font-size:.82rem}
+  .band{background:var(--cream);color:#1d2a22;border-radius:18px;padding:34px 32px;display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:center;margin:8px 0 4px}
+  .band h2{color:#163024;margin-bottom:10px}
+  .band p{color:#41544a;margin:0}
+  .band .stamp{display:flex;flex-direction:column;gap:8px;font-size:.9rem;font-weight:700}
+  .band .stamp span{border:2px solid #163024;border-radius:10px;padding:8px 12px;text-align:center}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .step{border-top:3px solid var(--acc);padding-top:12px}
+  .step b{display:block;font-size:.95rem;margin-bottom:4px}
+  .step small{color:var(--mut);font-size:.85rem}
+  .contact{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;background:var(--bg2);border:1px solid var(--line);border-radius:18px;padding:32px}
+  .contact a.big{font-size:1.6rem;font-weight:800;text-decoration:none;color:var(--cream);letter-spacing:-.3px}
+  .contact a.big:hover{color:var(--acc2)}
+  .contact ul{margin:12px 0 0;padding:0;list-style:none;color:var(--mut);font-size:.93rem}
+  .contact li{margin:6px 0}
+  .contact li b{color:var(--cream);font-weight:600}
+  footer{border-top:1px solid var(--line);padding:26px 0 34px;color:#7f9788;font-size:.83rem}
+  .frow{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  @media(max-width:860px){
+    nav{display:none}
+    .hero .wrap{grid-template-columns:1fr;padding-top:44px}
+    .facts{grid-template-columns:repeat(2,1fr)}
+    .grid3{grid-template-columns:1fr 1fr}
+    .serve,.steps{grid-template-columns:repeat(2,1fr)}
+    .band,.contact{grid-template-columns:1fr}
+    h1{font-size:2rem}
+  }
+  @media(max-width:520px){.grid3{grid-template-columns:1fr}.serve,.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hrow">
+    <div class="brand">
+      <svg width="30" height="30" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3l6 9h-4l5 8h-5l3 5H11l3-5H9l5-8h-4l6-9z" fill="#e07a2f"/><rect x="14.5" y="24" width="3" height="6" fill="#a8bfb0"/></svg>
+      B&amp;B Tree Management
+    </div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#serve">Who We Serve</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="callbtn" href="tel:+18653667313">(865) 366-7313</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker"><span></span>Veteran-Owned · SDVOSB · Tennessee</div>
+      <h1>Right-of-way clearing &amp; vegetation management, done by veterans.</h1>
+      <p class="lead">B&amp;B Tree Management is a service-disabled veteran-owned small business (SDVOSB) delivering vegetation management, ROW clearing, forestry mulching and emergency tree service for federal agencies, utilities, municipalities and construction contractors across Tennessee.</p>
+      <div class="cta">
+        <a class="callbtn" href="tel:+18653667313">Call (865) 366-7313</a>
+        <a class="ghost" href="mailto:steve@seviertree.com?subject=Capability%20statement%20request">Request capability statement</a>
+      </div>
+    </div>
+    <div class="heroart">
+      <svg viewBox="0 0 420 300" width="100%" role="img" aria-label="Power line corridor cleared through pine trees">
+        <rect width="420" height="300" rx="12" fill="#0f2119"/>
+        <circle cx="330" cy="70" r="34" fill="#e07a2f" opacity=".22"/>
+        <circle cx="330" cy="70" r="20" fill="#e07a2f" opacity=".55"/>
+        <path d="M0 240h420" stroke="#22493a" stroke-width="2"/>
+        <path d="M0 258c60-10 120-10 180 0s130 8 240-4v50H0z" fill="#132b20"/>
+        <g fill="#1f4a37">
+          <path d="M40 238l22-56 22 56z"/><path d="M76 238l26-70 26 70z"/><path d="M318 238l24-62 24 62z"/><path d="M360 238l18-46 18 46z"/>
+        </g>
+        <line x1="150" y1="52" x2="150" y2="238" stroke="#a8bfb0" stroke-width="4"/>
+        <line x1="220" y1="52" x2="220" y2="238" stroke="#a8bfb0" stroke-width="4"/>
+        <path d="M110 70c40 14 100 14 150 0" stroke="#e07a2f" stroke-width="2.5" fill="none"/>
+        <path d="M120 92c36 12 92 12 132 0" stroke="#e07a2f" stroke-width="2" fill="none" opacity=".6"/>
+        <g fill="#1f4a37"><path d="M100 238l18-44 18 44z"/><path d="M250 238l20-50 20 50z"/></g>
+        <text x="18" y="30" fill="#7f9788" font-family="Arial" font-size="11" letter-spacing="2">ROW CORRIDOR</text>
+      </svg>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="facts">
+    <div class="fact"><b>SDVOSB</b><small>Service-disabled veteran-owned</small></div>
+    <div class="fact"><b>Licensed &amp; insured</b><small>Fully covered crews</small></div>
+    <div class="fact"><b>Firewise-aware</b><small>Fuels reduction &amp; defensible space</small></div>
+    <div class="fact"><b>Statewide reach</b><small>Tennessee, utility &amp; gov. projects</small></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <p class="sub">From utility corridors to storm-damaged lots — one veteran-owned contractor for the whole job.</p>
+    <div class="grid3">
+      <div class="card">
+        <svg class="icon" viewBox="0 0 34 34" fill="none" stroke="#e07a2f" stroke-width="2"><path d="M6 28L28 6M10 6h6M18 6h6M6 10v6M6 18v6"/></svg>
+        <h3>Right-of-Way Clearing</h3>
+        <p>Corridor maintenance and vegetation control for utilities, municipalities and public infrastructure.</p>
+      </div>
+      <div class="card">
+        <svg class="icon" viewBox="0 0 34 34" fill="none" stroke="#e07a2f" stroke-width="2"><path d="M17 4l9 14h-6l6 10H8l6-10H8L17 4z"/></svg>
+        <h3>Vegetation Management</h3>
+        <p>Scheduled programs that keep rights-of-way, roadsides and campuses clear and safe year-round.</p>
+      </div>
+      <div class="card">
+        <svg class="icon" viewBox="0 0 34 34" fill="none" stroke="#e07a2f" stroke-width="2"><path d="M5 18h24M8 18a9 9 0 0118 0"/><path d="M17 27v3M11 26l-2 3M23 26l2 3"/></svg>
+        <h3>Forestry Mulching</h3>
+        <p>Brush and undergrowth cleared in place — no burn piles, usable ground faster.</p>
+      </div>
+      <div class="card">
+        <svg class="icon" viewBox="0 0 34 34" fill="none" stroke="#e07a2f" stroke-width="2"><rect x="5" y="20" width="24" height="9" rx="2"/><path d="M9 20l6-12h4l6 12"/></svg>
+        <h3>Land Clearing</h3>
+        <p>Lot preparation and acreage clearing for builders, developers and contractors.</p>
+      </div>
+      <div class="card">
+        <svg class="icon" viewBox="0 0 34 34" fill="none" stroke="#e07a2f" stroke-width="2"><path d="M17 5v10M17 15l-7 14h14l-7-14z"/><path d="M8 29h18"/></svg>
+        <h3>Emergency Tree Service</h3>
+        <p>Storm response and hazard tree removal for roads, lines and properties.</p>
+      </div>
+      <div class="card">
+        <svg class="icon" viewBox="0 0 34 34" fill="none" stroke="#e07a2f" stroke-width="2"><path d="M17 6c5 4 8 8 8 12a8 8 0 01-16 0c0-4 3-8 8-12z"/></svg>
+        <h3>Seasonal Tree Care</h3>
+        <p>Trimming, pruning, bush removal and maintenance timed to the season.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="serve" style="padding-top:8px">
+  <div class="wrap">
+    <h2>Who we serve</h2>
+    <p class="sub">Built for agencies and primes that need documented, insured, veteran-owned performance.</p>
+    <div class="serve">
+      <div>Federal agencies<small>Contract-ready SDVOSB</small></div>
+      <div>Utilities<small>ROW corridor maintenance</small></div>
+      <div>Municipalities<small>Roadsides &amp; public land</small></div>
+      <div>Construction contractors<small>Site prep &amp; clearing</small></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:12px">
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <h2>A capability statement, ready when you are.</h2>
+        <p>Need our SDVOSB documentation, insurance certificates and crew capabilities for a bid or vendor package? Call or email and we will send everything over the same day.</p>
+        <div class="cta" style="margin-top:18px">
+          <a class="callbtn" href="tel:+18653667313">Call (865) 366-7313</a>
+          <a class="ghost" style="color:#163024;border-color:#163024" href="mailto:steve@seviertree.com?subject=Capability%20statement%20request">Email steve@seviertree.com</a>
+        </div>
+      </div>
+      <div class="stamp">
+        <span>SDVOSB · Veteran-Owned</span>
+        <span>Licensed &amp; Insured</span>
+        <span>Firewise</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="process" style="padding-top:12px">
+  <div class="wrap">
+    <h2>How a project runs</h2>
+    <p class="sub">Straightforward, documented, and safe from the first site walk to close-out.</p>
+    <div class="steps">
+      <div class="step"><b>1. Site walk &amp; scope</b><small>We look at access, hazards and the clearing line.</small></div>
+      <div class="step"><b>2. Plan &amp; safety</b><small>Crew, equipment and utility coordination.</small></div>
+      <div class="step"><b>3. Mobilize &amp; clear</b><small>Mulching, felling, trimming — done to spec.</small></div>
+      <div class="step"><b>4. Clean close-out</b><small>Site left tidy, documentation delivered.</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="padding-top:12px">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <h2 style="margin-bottom:6px">Let's talk about your corridor or lot.</h2>
+        <p class="sub" style="margin-bottom:14px">Free estimates · emergency response · capability statements</p>
+        <a class="big" href="tel:+18653667313">(865) 366-7313</a>
+      </div>
+      <ul>
+        <li><b>Email:</b> <a href="mailto:steve@seviertree.com">steve@seviertree.com</a></li>
+        <li><b>Location:</b> Tennessee — serving statewide</li>
+        <li><b>Also:</b> Wood chips request form · Job opportunities · Employment application</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap frow">
+    <span>B&amp;B Tree Management — veteran-owned vegetation management &amp; ROW clearing.</span>
+    <span>(865) 366-7313 · steve@seviertree.com</span>
+  </div>
+</footer>
+</body>
+</html>
